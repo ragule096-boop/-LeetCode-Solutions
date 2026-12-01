@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T14:49:42.625Z",
+  "updatedAt": "2026-12-01T14:49:48.590Z",
   "problems": [
     {
       "frontendId": "570",
@@ -104,6 +104,26 @@
           "path": "Leetcode/1075-project-employees-i/1075-project-employees-i.sql",
           "sha": "e30b0df47de385db5faeef2c45a1a5555280d713",
           "lastSyncedAt": "2026-12-01T14:49:10.543Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1378",
+      "title": "Replace Employee ID With The Unique Identifier",
+      "slug": "replace-employee-id-with-the-unique-identifier",
+      "problemName": "1378-replace-employee-id-with-the-unique-identifier",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/",
+      "folderPath": "Leetcode/1378-replace-employee-id-with-the-unique-identifier/",
+      "readmePath": "Leetcode/1378-replace-employee-id-with-the-unique-identifier/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1378-replace-employee-id-with-the-unique-identifier.sql",
+          "path": "Leetcode/1378-replace-employee-id-with-the-unique-identifier/1378-replace-employee-id-with-the-unique-identifier.sql",
+          "sha": "bb0c54080136be87b98b6a8d1d1cb043faca26f9",
+          "lastSyncedAt": "2026-12-01T14:49:48.590Z"
         }
       ]
     },
