@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-01T14:43:45.917Z",
+  "updatedAt": "2026-12-01T14:45:49.589Z",
   "problems": [
     {
       "frontendId": "36",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0036-valid-sudoku/0036-valid-sudoku.java",
           "sha": "adcea24b0334fbf3d9f5d3ed07d89f11df620206",
           "lastSyncedAt": "2026-12-01T14:40:44.739Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "79",
+      "title": "Word Search",
+      "slug": "word-search",
+      "problemName": "0079-word-search",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/word-search/",
+      "folderPath": "Leetcode/0079-word-search/",
+      "readmePath": "Leetcode/0079-word-search/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0079-word-search.java",
+          "path": "Leetcode/0079-word-search/0079-word-search.java",
+          "sha": "74c86b42e0069ced84f4c7b42935e70bca2453ed",
+          "lastSyncedAt": "2026-12-01T14:45:49.589Z"
         }
       ]
     },
