@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-01T14:44:55.230Z",
+  "updatedAt": "2026-12-01T14:45:06.957Z",
   "problems": [
     {
       "frontendId": "98",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0103-binary-tree-zigzag-level-order-traversal/0103-binary-tree-zigzag-level-order-traversal.java",
           "sha": "5f25941b3032c555d81e86843e5d7d3812e92026",
           "lastSyncedAt": "2026-12-01T14:44:16.399Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "108",
+      "title": "Convert Sorted Array to Binary Search Tree",
+      "slug": "convert-sorted-array-to-binary-search-tree",
+      "problemName": "0108-convert-sorted-array-to-binary-search-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/",
+      "folderPath": "Leetcode/0108-convert-sorted-array-to-binary-search-tree/",
+      "readmePath": "Leetcode/0108-convert-sorted-array-to-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0108-convert-sorted-array-to-binary-search-tree.java",
+          "path": "Leetcode/0108-convert-sorted-array-to-binary-search-tree/0108-convert-sorted-array-to-binary-search-tree.java",
+          "sha": "21bc4c9671ea261da7ef1a6eb2ede94780a37bd7",
+          "lastSyncedAt": "2026-12-01T14:45:06.957Z"
         }
       ]
     },
