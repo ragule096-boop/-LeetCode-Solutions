@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T15:23:39.779Z",
+  "updatedAt": "2026-12-01T15:35:45.260Z",
   "problems": [
     {
       "frontendId": "136",
@@ -63,7 +63,7 @@
           "filename": "0190-reverse-bits.java",
           "path": "Leetcode/0190-reverse-bits/0190-reverse-bits.java",
           "sha": "1bcf0af7bedd47277cfa04ff163111e18cceea85",
-          "lastSyncedAt": "2026-12-01T14:51:54.191Z"
+          "lastSyncedAt": "2026-12-01T15:35:45.260Z"
         }
       ]
     },
