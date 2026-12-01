@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T14:50:16.280Z",
+  "updatedAt": "2026-12-01T14:50:23.679Z",
   "problems": [
+    {
+      "frontendId": "176",
+      "title": "Second Highest Salary",
+      "slug": "second-highest-salary",
+      "problemName": "0176-second-highest-salary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/second-highest-salary/",
+      "folderPath": "Leetcode/0176-second-highest-salary/",
+      "readmePath": "Leetcode/0176-second-highest-salary/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0176-second-highest-salary.sql",
+          "path": "Leetcode/0176-second-highest-salary/0176-second-highest-salary.sql",
+          "sha": "a997ae007357505ee501b333a8e69b6ecfa867c1",
+          "lastSyncedAt": "2026-12-01T14:50:23.679Z"
+        }
+      ]
+    },
     {
       "frontendId": "570",
       "title": "Managers with at Least 5 Direct Reports",
