@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T14:46:20.360Z",
+  "updatedAt": "2026-12-01T14:48:36.905Z",
   "problems": [
     {
       "frontendId": "155",
@@ -104,6 +104,26 @@
           "path": "Leetcode/0449-serialize-and-deserialize-bst/0449-serialize-and-deserialize-bst.java",
           "sha": "cfb47cd75d4170a0aa15c35152459c319b5aaf38",
           "lastSyncedAt": "2026-12-01T14:43:58.599Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "707",
+      "title": "Design Linked List",
+      "slug": "design-linked-list",
+      "problemName": "0707-design-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-linked-list/",
+      "folderPath": "Leetcode/0707-design-linked-list/",
+      "readmePath": "Leetcode/0707-design-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0707-design-linked-list.java",
+          "path": "Leetcode/0707-design-linked-list/0707-design-linked-list.java",
+          "sha": "b16a7b0030b857fbc94878ac1d0f347684b5ec43",
+          "lastSyncedAt": "2026-12-01T14:48:36.905Z"
         }
       ]
     },
