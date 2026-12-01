@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T14:42:55.728Z",
+  "updatedAt": "2026-12-01T14:45:22.872Z",
   "problems": [
     {
       "frontendId": "24",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java",
           "sha": "28410d84cf81c44c062e995393e328815ae6cdd0",
           "lastSyncedAt": "2026-12-01T14:34:36.310Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "25",
+      "title": "Reverse Nodes in k-Group",
+      "slug": "reverse-nodes-in-k-group",
+      "problemName": "0025-reverse-nodes-in-k-group",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+      "folderPath": "Leetcode/0025-reverse-nodes-in-k-group/",
+      "readmePath": "Leetcode/0025-reverse-nodes-in-k-group/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0025-reverse-nodes-in-k-group.java",
+          "path": "Leetcode/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java",
+          "sha": "cfe6edc689f4c72d03822eb292038fb4f7b8dcfa",
+          "lastSyncedAt": "2026-12-01T14:45:22.872Z"
         }
       ]
     },
