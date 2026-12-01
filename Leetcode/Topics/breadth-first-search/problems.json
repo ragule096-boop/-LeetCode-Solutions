@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T15:30:03.832Z",
+  "updatedAt": "2026-12-01T15:32:37.517Z",
   "problems": [
     {
       "frontendId": "100",
@@ -423,7 +423,7 @@
           "filename": "0743-network-delay-time.java",
           "path": "Leetcode/0743-network-delay-time/0743-network-delay-time.java",
           "sha": "4478642c71b4e8b3de3a1e0f67176af04c2382a7",
-          "lastSyncedAt": "2026-12-01T14:47:30.722Z"
+          "lastSyncedAt": "2026-12-01T15:32:37.517Z"
         }
       ]
     },
