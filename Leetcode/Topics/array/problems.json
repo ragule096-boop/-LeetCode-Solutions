@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:40:09.421Z",
+  "updatedAt": "2026-12-01T14:40:31.643Z",
   "problems": [
     {
       "frontendId": "200",
@@ -124,6 +124,26 @@
           "path": "Leetcode/1268-search-suggestions-system/1268-search-suggestions-system.java",
           "sha": "58065e630d03133e78c35a32db4847b1714b32e0",
           "lastSyncedAt": "2026-12-01T14:32:27.810Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2133",
+      "title": "Check if Every Row and Column Contains All Numbers",
+      "slug": "check-if-every-row-and-column-contains-all-numbers",
+      "problemName": "2133-check-if-every-row-and-column-contains-all-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers/",
+      "folderPath": "Leetcode/2133-check-if-every-row-and-column-contains-all-numbers/",
+      "readmePath": "Leetcode/2133-check-if-every-row-and-column-contains-all-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2133-check-if-every-row-and-column-contains-all-numbers.java",
+          "path": "Leetcode/2133-check-if-every-row-and-column-contains-all-numbers/2133-check-if-every-row-and-column-contains-all-numbers.java",
+          "sha": "e13691e859be98fb838c2f08ebfa6fd6630c708a",
+          "lastSyncedAt": "2026-12-01T14:40:31.643Z"
         }
       ]
     },
