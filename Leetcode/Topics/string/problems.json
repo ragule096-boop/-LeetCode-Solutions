@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T14:38:17.394Z",
+  "updatedAt": "2026-12-01T14:38:51.290Z",
   "problems": [
     {
       "frontendId": "22",
@@ -104,6 +104,26 @@
           "path": "Leetcode/0981-time-based-key-value-store/0981-time-based-key-value-store.java",
           "sha": "bba3d1bb83da1c92c2769b46ac96529346592561",
           "lastSyncedAt": "2026-12-01T14:36:59.489Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1190",
+      "title": "Reverse Substrings Between Each Pair of Parentheses",
+      "slug": "reverse-substrings-between-each-pair-of-parentheses",
+      "problemName": "1190-reverse-substrings-between-each-pair-of-parentheses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses/",
+      "folderPath": "Leetcode/1190-reverse-substrings-between-each-pair-of-parentheses/",
+      "readmePath": "Leetcode/1190-reverse-substrings-between-each-pair-of-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1190-reverse-substrings-between-each-pair-of-parentheses.java",
+          "path": "Leetcode/1190-reverse-substrings-between-each-pair-of-parentheses/1190-reverse-substrings-between-each-pair-of-parentheses.java",
+          "sha": "1575396f398f8c8ebb4d4e000a8ece1486830fe8",
+          "lastSyncedAt": "2026-12-01T14:38:51.290Z"
         }
       ]
     },
