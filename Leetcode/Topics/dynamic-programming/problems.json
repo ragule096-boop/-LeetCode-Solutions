@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T14:37:38.500Z",
+  "updatedAt": "2026-12-01T14:46:56.952Z",
   "problems": [
     {
       "frontendId": "22",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0022-generate-parentheses/0022-generate-parentheses.java",
           "sha": "328a14e1f7bc112591317c659d17e3c31a4c2191",
           "lastSyncedAt": "2026-12-01T14:32:06.691Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "152",
+      "title": "Maximum Product Subarray",
+      "slug": "maximum-product-subarray",
+      "problemName": "0152-maximum-product-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/",
+      "folderPath": "Leetcode/0152-maximum-product-subarray/",
+      "readmePath": "Leetcode/0152-maximum-product-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0152-maximum-product-subarray.java",
+          "path": "Leetcode/0152-maximum-product-subarray/0152-maximum-product-subarray.java",
+          "sha": "026a098acdec86215758317a6da30e55ea67d543",
+          "lastSyncedAt": "2026-12-01T14:46:56.952Z"
         }
       ]
     },
