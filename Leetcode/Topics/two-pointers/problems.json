@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T14:41:31.195Z",
+  "updatedAt": "2026-12-01T14:45:33.752Z",
   "problems": [
     {
       "frontendId": "61",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0061-rotate-list/0061-rotate-list.java",
           "sha": "57527ce11dc5a6a93a1a53d56215ce34cba03c8d",
           "lastSyncedAt": "2026-12-01T14:41:31.195Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "86",
+      "title": "Partition List",
+      "slug": "partition-list",
+      "problemName": "0086-partition-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-list/",
+      "folderPath": "Leetcode/0086-partition-list/",
+      "readmePath": "Leetcode/0086-partition-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0086-partition-list.java",
+          "path": "Leetcode/0086-partition-list/0086-partition-list.java",
+          "sha": "8345c5d30362416ef95c8fbd149d846a97b53e22",
+          "lastSyncedAt": "2026-12-01T14:45:33.752Z"
         }
       ]
     },
