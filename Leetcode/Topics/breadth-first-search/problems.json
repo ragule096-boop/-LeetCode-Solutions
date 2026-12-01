@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T14:44:16.399Z",
+  "updatedAt": "2026-12-01T14:44:26.954Z",
   "problems": [
     {
       "frontendId": "101",
@@ -344,6 +344,26 @@
           "path": "Leetcode/0827-making-a-large-island/0827-making-a-large-island.java",
           "sha": "f693721a73ed5213c6e75b012694e8c36969a0b6",
           "lastSyncedAt": "2026-12-01T14:35:21.048Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1302",
+      "title": "Deepest Leaves Sum",
+      "slug": "deepest-leaves-sum",
+      "problemName": "1302-deepest-leaves-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/deepest-leaves-sum/",
+      "folderPath": "Leetcode/1302-deepest-leaves-sum/",
+      "readmePath": "Leetcode/1302-deepest-leaves-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1302-deepest-leaves-sum.java",
+          "path": "Leetcode/1302-deepest-leaves-sum/1302-deepest-leaves-sum.java",
+          "sha": "e64910737854f90a9eae70fe6970f5d5d16c1f64",
+          "lastSyncedAt": "2026-12-01T14:44:26.954Z"
         }
       ]
     },
