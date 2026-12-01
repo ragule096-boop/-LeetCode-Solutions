@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "monotonic-stack",
+    "name": "Monotonic Stack",
+    "tagId": "61054"
+  },
+  "updatedAt": "2026-12-01T14:56:09.779Z",
+  "problems": [
+    {
+      "frontendId": "739",
+      "title": "Daily Temperatures",
+      "slug": "daily-temperatures",
+      "problemName": "0739-daily-temperatures",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/daily-temperatures/",
+      "folderPath": "Leetcode/0739-daily-temperatures/",
+      "readmePath": "Leetcode/0739-daily-temperatures/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0739-daily-temperatures.py",
+          "path": "Leetcode/0739-daily-temperatures/0739-daily-temperatures.py",
+          "sha": "3e540f2e4c5a1d4eabc562e877c2de4f5f153c98",
+          "lastSyncedAt": "2026-12-01T14:56:09.779Z"
+        }
+      ]
+    }
+  ]
+}
