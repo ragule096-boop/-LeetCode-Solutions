@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T14:51:06.715Z",
+  "updatedAt": "2026-12-01T14:51:27.457Z",
   "problems": [
     {
       "frontendId": "19",
@@ -184,6 +184,26 @@
           "path": "Leetcode/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
           "sha": "353fe0fb845ec5d8a540fc8eeacff55290e4a67c",
           "lastSyncedAt": "2026-12-01T14:47:22.804Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "143",
+      "title": "Reorder List",
+      "slug": "reorder-list",
+      "problemName": "0143-reorder-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reorder-list/",
+      "folderPath": "Leetcode/0143-reorder-list/",
+      "readmePath": "Leetcode/0143-reorder-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0143-reorder-list.java",
+          "path": "Leetcode/0143-reorder-list/0143-reorder-list.java",
+          "sha": "72683333f00d009f935d728be092480f74ca2c9f",
+          "lastSyncedAt": "2026-12-01T14:51:27.457Z"
         }
       ]
     },
