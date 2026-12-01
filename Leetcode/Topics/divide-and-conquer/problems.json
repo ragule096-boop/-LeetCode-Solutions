@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-01T14:45:06.957Z",
+  "updatedAt": "2026-12-01T14:48:10.383Z",
   "problems": [
     {
       "frontendId": "108",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0108-convert-sorted-array-to-binary-search-tree/0108-convert-sorted-array-to-binary-search-tree.java",
           "sha": "21bc4c9671ea261da7ef1a6eb2ede94780a37bd7",
           "lastSyncedAt": "2026-12-01T14:45:06.957Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "148",
+      "title": "Sort List",
+      "slug": "sort-list",
+      "problemName": "0148-sort-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-list/",
+      "folderPath": "Leetcode/0148-sort-list/",
+      "readmePath": "Leetcode/0148-sort-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0148-sort-list.java",
+          "path": "Leetcode/0148-sort-list/0148-sort-list.java",
+          "sha": "4a94d1d02efa35fe4ffa8584b62159203db6eddf",
+          "lastSyncedAt": "2026-12-01T14:48:10.383Z"
         }
       ]
     },
