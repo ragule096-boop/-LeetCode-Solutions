@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T15:23:02.992Z",
+  "updatedAt": "2026-12-01T15:23:16.606Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1523,7 +1523,7 @@
           "filename": "2300-successful-pairs-of-spells-and-potions.java",
           "path": "Leetcode/2300-successful-pairs-of-spells-and-potions/2300-successful-pairs-of-spells-and-potions.java",
           "sha": "c5e22e445ef62ba710e472431542992e28a0e724",
-          "lastSyncedAt": "2026-12-01T14:35:38.198Z"
+          "lastSyncedAt": "2026-12-01T15:23:16.606Z"
         }
       ]
     },
