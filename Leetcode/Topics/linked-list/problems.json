@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T15:39:15.390Z",
+  "updatedAt": "2026-12-01T15:39:52.817Z",
   "problems": [
     {
       "frontendId": "2",
@@ -423,7 +423,7 @@
           "filename": "0876-middle-of-the-linked-list.py",
           "path": "Leetcode/0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.py",
           "sha": "300edcc500ef0dc8a825cde77c5e0dfd4b7ce7c9",
-          "lastSyncedAt": "2026-12-01T14:57:21.465Z"
+          "lastSyncedAt": "2026-12-01T15:39:52.817Z"
         }
       ]
     },
