@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T15:28:49.419Z",
+  "updatedAt": "2026-12-01T15:30:54.588Z",
   "problems": [
     {
       "frontendId": "2",
@@ -123,7 +123,7 @@
           "filename": "0025-reverse-nodes-in-k-group.java",
           "path": "Leetcode/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java",
           "sha": "cfe6edc689f4c72d03822eb292038fb4f7b8dcfa",
-          "lastSyncedAt": "2026-12-01T14:45:22.872Z"
+          "lastSyncedAt": "2026-12-01T15:30:54.588Z"
         }
       ]
     },
