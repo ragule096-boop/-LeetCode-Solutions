@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-01T15:09:30.305Z",
+  "updatedAt": "2026-12-01T15:13:27.863Z",
   "problems": [
     {
       "frontendId": "36",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0036-valid-sudoku/0036-valid-sudoku.java",
           "sha": "adcea24b0334fbf3d9f5d3ed07d89f11df620206",
           "lastSyncedAt": "2026-12-01T14:40:44.739Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "problemName": "0048-rotate-image",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-image/",
+      "folderPath": "Leetcode/0048-rotate-image/",
+      "readmePath": "Leetcode/0048-rotate-image/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0048-rotate-image.py",
+          "path": "Leetcode/0048-rotate-image/0048-rotate-image.py",
+          "sha": "b2058a96cc9684b90774691f1735181ee541af4e",
+          "lastSyncedAt": "2026-12-01T15:13:27.863Z"
         }
       ]
     },
