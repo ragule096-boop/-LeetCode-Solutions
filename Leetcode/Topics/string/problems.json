@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T14:43:17.878Z",
+  "updatedAt": "2026-12-01T14:43:58.599Z",
   "problems": [
     {
       "frontendId": "22",
@@ -104,6 +104,26 @@
           "path": "Leetcode/0399-evaluate-division/0399-evaluate-division.java",
           "sha": "aebaea3a4582b42c45616abb225316cb87140d8a",
           "lastSyncedAt": "2026-12-01T14:34:48.298Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "449",
+      "title": "Serialize and Deserialize BST",
+      "slug": "serialize-and-deserialize-bst",
+      "problemName": "0449-serialize-and-deserialize-bst",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/serialize-and-deserialize-bst/",
+      "folderPath": "Leetcode/0449-serialize-and-deserialize-bst/",
+      "readmePath": "Leetcode/0449-serialize-and-deserialize-bst/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0449-serialize-and-deserialize-bst.java",
+          "path": "Leetcode/0449-serialize-and-deserialize-bst/0449-serialize-and-deserialize-bst.java",
+          "sha": "cfb47cd75d4170a0aa15c35152459c319b5aaf38",
+          "lastSyncedAt": "2026-12-01T14:43:58.599Z"
         }
       ]
     },
