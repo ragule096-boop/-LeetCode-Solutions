@@ -5,8 +5,28 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T14:39:31.568Z",
+  "updatedAt": "2026-12-01T14:41:01.299Z",
   "problems": [
+    {
+      "frontendId": "116",
+      "title": "Populating Next Right Pointers in Each Node",
+      "slug": "populating-next-right-pointers-in-each-node",
+      "problemName": "0116-populating-next-right-pointers-in-each-node",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node/",
+      "folderPath": "Leetcode/0116-populating-next-right-pointers-in-each-node/",
+      "readmePath": "Leetcode/0116-populating-next-right-pointers-in-each-node/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0116-populating-next-right-pointers-in-each-node.java",
+          "path": "Leetcode/0116-populating-next-right-pointers-in-each-node/0116-populating-next-right-pointers-in-each-node.java",
+          "sha": "7d180620d8212b71830cd352e2a3ae4096a87177",
+          "lastSyncedAt": "2026-12-01T14:41:01.299Z"
+        }
+      ]
+    },
     {
       "frontendId": "127",
       "title": "Word Ladder",
