@@ -5,8 +5,28 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-01T14:53:26.773Z",
+  "updatedAt": "2026-12-01T14:53:43.917Z",
   "problems": [
+    {
+      "frontendId": "94",
+      "title": "Binary Tree Inorder Traversal",
+      "slug": "binary-tree-inorder-traversal",
+      "problemName": "0094-binary-tree-inorder-traversal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+      "folderPath": "Leetcode/0094-binary-tree-inorder-traversal/",
+      "readmePath": "Leetcode/0094-binary-tree-inorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0094-binary-tree-inorder-traversal.java",
+          "path": "Leetcode/0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.java",
+          "sha": "a27d24e37c6b7b1a810bed047e1ec5cc1f311dd4",
+          "lastSyncedAt": "2026-12-01T14:53:43.917Z"
+        }
+      ]
+    },
     {
       "frontendId": "98",
       "title": "Validate Binary Search Tree",
