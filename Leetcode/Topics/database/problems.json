@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T14:49:18.378Z",
+  "updatedAt": "2026-12-01T14:49:24.637Z",
   "problems": [
+    {
+      "frontendId": "570",
+      "title": "Managers with at Least 5 Direct Reports",
+      "slug": "managers-with-at-least-5-direct-reports",
+      "problemName": "0570-managers-with-at-least-5-direct-reports",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/managers-with-at-least-5-direct-reports/",
+      "folderPath": "Leetcode/0570-managers-with-at-least-5-direct-reports/",
+      "readmePath": "Leetcode/0570-managers-with-at-least-5-direct-reports/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0570-managers-with-at-least-5-direct-reports.sql",
+          "path": "Leetcode/0570-managers-with-at-least-5-direct-reports/0570-managers-with-at-least-5-direct-reports.sql",
+          "sha": "d15dac37a713588658ef3a19b9357f4d819c4824",
+          "lastSyncedAt": "2026-12-01T14:49:24.637Z"
+        }
+      ]
+    },
     {
       "frontendId": "620",
       "title": "Not Boring Movies",
