@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T14:55:50.156Z",
+  "updatedAt": "2026-12-01T14:57:55.537Z",
   "problems": [
     {
       "frontendId": "22",
@@ -104,6 +104,26 @@
           "path": "Leetcode/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.py",
           "sha": "2f11856e7bff11806ca72d0e12722d00cd849810",
           "lastSyncedAt": "2026-12-01T14:55:50.156Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1143",
+      "title": "Longest Common Subsequence",
+      "slug": "longest-common-subsequence",
+      "problemName": "1143-longest-common-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/",
+      "folderPath": "Leetcode/1143-longest-common-subsequence/",
+      "readmePath": "Leetcode/1143-longest-common-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1143-longest-common-subsequence.py",
+          "path": "Leetcode/1143-longest-common-subsequence/1143-longest-common-subsequence.py",
+          "sha": "298a318a409633a2e4c475523e2afb384a0ea285",
+          "lastSyncedAt": "2026-12-01T14:57:55.537Z"
         }
       ]
     },
