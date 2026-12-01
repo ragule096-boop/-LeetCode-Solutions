@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T14:36:59.489Z",
+  "updatedAt": "2026-12-01T14:37:13.883Z",
   "problems": [
+    {
+      "frontendId": "653",
+      "title": "Two Sum IV - Input is a BST",
+      "slug": "two-sum-iv-input-is-a-bst",
+      "problemName": "0653-two-sum-iv-input-is-a-bst",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/",
+      "folderPath": "Leetcode/0653-two-sum-iv-input-is-a-bst/",
+      "readmePath": "Leetcode/0653-two-sum-iv-input-is-a-bst/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0653-two-sum-iv-input-is-a-bst.java",
+          "path": "Leetcode/0653-two-sum-iv-input-is-a-bst/0653-two-sum-iv-input-is-a-bst.java",
+          "sha": "c75b7af231d9e78a482da5370b53b0bf127388e0",
+          "lastSyncedAt": "2026-12-01T14:37:13.883Z"
+        }
+      ]
+    },
     {
       "frontendId": "721",
       "title": "Accounts Merge",
