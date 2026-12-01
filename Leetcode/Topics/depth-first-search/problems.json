@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T15:26:01.857Z",
+  "updatedAt": "2026-12-01T15:26:07.817Z",
   "problems": [
     {
       "frontendId": "79",
@@ -383,7 +383,7 @@
           "filename": "0404-sum-of-left-leaves.java",
           "path": "Leetcode/0404-sum-of-left-leaves/0404-sum-of-left-leaves.java",
           "sha": "f7cbe5209368dfd617502e43814ca0488f713cd8",
-          "lastSyncedAt": "2026-12-01T14:39:31.568Z"
+          "lastSyncedAt": "2026-12-01T15:26:07.817Z"
         }
       ]
     },
