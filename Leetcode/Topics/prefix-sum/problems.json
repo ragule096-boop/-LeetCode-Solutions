@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-01T14:55:39.466Z",
+  "updatedAt": "2026-12-01T14:59:05.141Z",
   "problems": [
     {
       "frontendId": "560",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.py",
           "sha": "31b55bc530a169190e17eaccd90cb3811cf07d7c",
           "lastSyncedAt": "2026-12-01T14:55:39.466Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "724",
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
+      "problemName": "0724-find-pivot-index",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-pivot-index/",
+      "folderPath": "Leetcode/0724-find-pivot-index/",
+      "readmePath": "Leetcode/0724-find-pivot-index/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0724-find-pivot-index.py",
+          "path": "Leetcode/0724-find-pivot-index/0724-find-pivot-index.py",
+          "sha": "3ae948356aae0956459110883c474afda4ad17f9",
+          "lastSyncedAt": "2026-12-01T14:59:05.141Z"
         }
       ]
     },
