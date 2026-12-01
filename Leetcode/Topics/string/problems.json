@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T14:46:20.360Z",
+  "updatedAt": "2026-12-01T14:46:45.913Z",
   "problems": [
     {
       "frontendId": "22",
@@ -104,6 +104,26 @@
           "path": "Leetcode/0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.java",
           "sha": "36ee36204ec8b52e503fb16da9cc889b1846955f",
           "lastSyncedAt": "2026-12-01T14:46:20.360Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "273",
+      "title": "Integer to English Words",
+      "slug": "integer-to-english-words",
+      "problemName": "0273-integer-to-english-words",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-to-english-words/",
+      "folderPath": "Leetcode/0273-integer-to-english-words/",
+      "readmePath": "Leetcode/0273-integer-to-english-words/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0273-integer-to-english-words.java",
+          "path": "Leetcode/0273-integer-to-english-words/0273-integer-to-english-words.java",
+          "sha": "a0db7f870a35a0d94ec27d62f76709d964ea87cf",
+          "lastSyncedAt": "2026-12-01T14:46:45.913Z"
         }
       ]
     },
