@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T15:10:25.841Z",
+  "updatedAt": "2026-12-01T15:11:59.687Z",
   "problems": [
     {
       "frontendId": "12",
@@ -184,6 +184,26 @@
           "path": "Leetcode/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
           "sha": "353fe0fb845ec5d8a540fc8eeacff55290e4a67c",
           "lastSyncedAt": "2026-12-01T14:47:22.804Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "problemName": "0141-linked-list-cycle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+      "folderPath": "Leetcode/0141-linked-list-cycle/",
+      "readmePath": "Leetcode/0141-linked-list-cycle/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0141-linked-list-cycle.py",
+          "path": "Leetcode/0141-linked-list-cycle/0141-linked-list-cycle.py",
+          "sha": "cc624db515488ff9f4cefc580201b8b9a4578ea6",
+          "lastSyncedAt": "2026-12-01T15:11:59.687Z"
         }
       ]
     },
