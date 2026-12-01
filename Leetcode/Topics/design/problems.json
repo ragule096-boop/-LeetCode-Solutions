@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T15:28:13.255Z",
+  "updatedAt": "2026-12-01T15:29:08.527Z",
   "problems": [
     {
       "frontendId": "155",
@@ -83,7 +83,7 @@
           "filename": "0297-serialize-and-deserialize-binary-tree.java",
           "path": "Leetcode/0297-serialize-and-deserialize-binary-tree/0297-serialize-and-deserialize-binary-tree.java",
           "sha": "80c020adb50d1acba229071f609229161192fbd1",
-          "lastSyncedAt": "2026-12-01T14:43:17.878Z"
+          "lastSyncedAt": "2026-12-01T15:29:08.527Z"
         }
       ]
     },
