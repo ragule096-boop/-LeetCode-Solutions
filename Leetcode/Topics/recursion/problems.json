@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "recursion",
+    "name": "Recursion",
+    "tagId": "31"
+  },
+  "updatedAt": "2026-12-01T14:34:36.310Z",
+  "problems": [
+    {
+      "frontendId": "24",
+      "title": "Swap Nodes in Pairs",
+      "slug": "swap-nodes-in-pairs",
+      "problemName": "0024-swap-nodes-in-pairs",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+      "folderPath": "Leetcode/0024-swap-nodes-in-pairs/",
+      "readmePath": "Leetcode/0024-swap-nodes-in-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0024-swap-nodes-in-pairs.java",
+          "path": "Leetcode/0024-swap-nodes-in-pairs/0024-swap-nodes-in-pairs.java",
+          "sha": "28410d84cf81c44c062e995393e328815ae6cdd0",
+          "lastSyncedAt": "2026-12-01T14:34:36.310Z"
+        }
+      ]
+    }
+  ]
+}
