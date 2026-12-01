@@ -5,7 +5,7 @@
     "name": "Manacher",
     "tagId": "80991"
   },
-  "updatedAt": "2026-12-01T14:58:48.511Z",
+  "updatedAt": "2026-12-01T15:40:59.435Z",
   "problems": [
     {
       "frontendId": "5",
@@ -23,7 +23,7 @@
           "filename": "0005-longest-palindromic-substring.py",
           "path": "Leetcode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.py",
           "sha": "d1227364bb9b0f3bb0235dde2361a07197b2dbbe",
-          "lastSyncedAt": "2026-12-01T14:58:48.511Z"
+          "lastSyncedAt": "2026-12-01T15:40:59.435Z"
         }
       ]
     }
