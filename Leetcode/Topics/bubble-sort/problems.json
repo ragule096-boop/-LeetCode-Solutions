@@ -5,7 +5,7 @@
     "name": "Bubble Sort",
     "tagId": "79848"
   },
-  "updatedAt": "2026-12-01T15:11:09.211Z",
+  "updatedAt": "2026-12-01T15:44:00.373Z",
   "problems": [
     {
       "frontendId": "75",
@@ -23,7 +23,7 @@
           "filename": "0075-sort-colors.py",
           "path": "Leetcode/0075-sort-colors/0075-sort-colors.py",
           "sha": "23029d6cbfa6bfbeffdaf683b6714034f5f1d6d9",
-          "lastSyncedAt": "2026-12-01T15:11:09.211Z"
+          "lastSyncedAt": "2026-12-01T15:44:00.373Z"
         }
       ]
     }
