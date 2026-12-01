@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-01T14:35:38.198Z",
+  "updatedAt": "2026-12-01T14:42:39.184Z",
   "problems": [
+    {
+      "frontendId": "179",
+      "title": "Largest Number",
+      "slug": "largest-number",
+      "problemName": "0179-largest-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-number/",
+      "folderPath": "Leetcode/0179-largest-number/",
+      "readmePath": "Leetcode/0179-largest-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0179-largest-number.java",
+          "path": "Leetcode/0179-largest-number/0179-largest-number.java",
+          "sha": "433c16c55eaa10ea91be2d516ed1bef96ef81db7",
+          "lastSyncedAt": "2026-12-01T14:42:39.184Z"
+        }
+      ]
+    },
     {
       "frontendId": "721",
       "title": "Accounts Merge",
