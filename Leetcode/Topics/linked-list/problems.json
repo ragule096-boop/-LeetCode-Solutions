@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T14:45:41.904Z",
+  "updatedAt": "2026-12-01T14:47:22.804Z",
   "problems": [
     {
       "frontendId": "19",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0116-populating-next-right-pointers-in-each-node/0116-populating-next-right-pointers-in-each-node.java",
           "sha": "7d180620d8212b71830cd352e2a3ae4096a87177",
           "lastSyncedAt": "2026-12-01T14:41:01.299Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "138",
+      "title": "Copy List with Random Pointer",
+      "slug": "copy-list-with-random-pointer",
+      "problemName": "0138-copy-list-with-random-pointer",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+      "folderPath": "Leetcode/0138-copy-list-with-random-pointer/",
+      "readmePath": "Leetcode/0138-copy-list-with-random-pointer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0138-copy-list-with-random-pointer.java",
+          "path": "Leetcode/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
+          "sha": "353fe0fb845ec5d8a540fc8eeacff55290e4a67c",
+          "lastSyncedAt": "2026-12-01T14:47:22.804Z"
         }
       ]
     },
