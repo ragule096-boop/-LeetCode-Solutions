@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T14:50:51.046Z",
+  "updatedAt": "2026-12-01T14:52:28.737Z",
   "problems": [
     {
       "frontendId": "36",
@@ -104,6 +104,26 @@
           "path": "Leetcode/0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.java",
           "sha": "36ee36204ec8b52e503fb16da9cc889b1846955f",
           "lastSyncedAt": "2026-12-01T14:46:20.360Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "380",
+      "title": "Insert Delete GetRandom O(1)",
+      "slug": "insert-delete-getrandom-o1",
+      "problemName": "0380-insert-delete-getrandom-o1",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/insert-delete-getrandom-o1/",
+      "folderPath": "Leetcode/0380-insert-delete-getrandom-o1/",
+      "readmePath": "Leetcode/0380-insert-delete-getrandom-o1/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0380-insert-delete-getrandom-o1.java",
+          "path": "Leetcode/0380-insert-delete-getrandom-o1/0380-insert-delete-getrandom-o1.java",
+          "sha": "1027aab03f36a82c2c053f4f980b9c4b9aab1946",
+          "lastSyncedAt": "2026-12-01T14:52:28.737Z"
         }
       ]
     },
