@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T14:40:53.112Z",
+  "updatedAt": "2026-12-01T14:46:36.312Z",
   "problems": [
     {
       "frontendId": "668",
@@ -44,6 +44,26 @@
           "path": "Leetcode/3335-total-characters-in-string-after-transformations-i/3335-total-characters-in-string-after-transformations-i.java",
           "sha": "fbfcc1f3b7b5fc0301ae9218926cfa14ff88064c",
           "lastSyncedAt": "2026-12-01T14:37:38.500Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3536",
+      "title": "Maximum Product of Two Digits",
+      "slug": "maximum-product-of-two-digits",
+      "problemName": "3536-maximum-product-of-two-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-two-digits/",
+      "folderPath": "Leetcode/3536-maximum-product-of-two-digits/",
+      "readmePath": "Leetcode/3536-maximum-product-of-two-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3536-maximum-product-of-two-digits.java",
+          "path": "Leetcode/3536-maximum-product-of-two-digits/3536-maximum-product-of-two-digits.java",
+          "sha": "646bed5f392b8c9aaea16444ce72689fb70cf842",
+          "lastSyncedAt": "2026-12-01T14:46:36.312Z"
         }
       ]
     },
