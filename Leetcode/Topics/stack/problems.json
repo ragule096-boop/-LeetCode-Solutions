@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T15:24:49.277Z",
+  "updatedAt": "2026-12-01T15:25:35.414Z",
   "problems": [
     {
       "frontendId": "20",
@@ -223,7 +223,7 @@
           "filename": "1190-reverse-substrings-between-each-pair-of-parentheses.java",
           "path": "Leetcode/1190-reverse-substrings-between-each-pair-of-parentheses/1190-reverse-substrings-between-each-pair-of-parentheses.java",
           "sha": "1575396f398f8c8ebb4d4e000a8ece1486830fe8",
-          "lastSyncedAt": "2026-12-01T14:38:51.290Z"
+          "lastSyncedAt": "2026-12-01T15:25:35.414Z"
         }
       ]
     },
