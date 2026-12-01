@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T14:34:14.655Z",
+  "updatedAt": "2026-12-01T14:36:59.489Z",
   "problems": [
     {
       "frontendId": "721",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0947-most-stones-removed-with-same-row-or-column/0947-most-stones-removed-with-same-row-or-column.java",
           "sha": "655d63e19dac0f36aff01054313615dfc4f8e479",
           "lastSyncedAt": "2026-12-01T14:33:28.979Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "981",
+      "title": "Time Based Key-Value Store",
+      "slug": "time-based-key-value-store",
+      "problemName": "0981-time-based-key-value-store",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/time-based-key-value-store/",
+      "folderPath": "Leetcode/0981-time-based-key-value-store/",
+      "readmePath": "Leetcode/0981-time-based-key-value-store/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0981-time-based-key-value-store.java",
+          "path": "Leetcode/0981-time-based-key-value-store/0981-time-based-key-value-store.java",
+          "sha": "bba3d1bb83da1c92c2769b46ac96529346592561",
+          "lastSyncedAt": "2026-12-01T14:36:59.489Z"
         }
       ]
     }
