@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T15:33:33.488Z",
+  "updatedAt": "2026-12-01T15:33:39.804Z",
   "problems": [
     {
       "frontendId": "2",
@@ -443,7 +443,7 @@
           "filename": "1472-design-browser-history.java",
           "path": "Leetcode/1472-design-browser-history/1472-design-browser-history.java",
           "sha": "835814fc60bbd07355082ef48cdb8998300cda8d",
-          "lastSyncedAt": "2026-12-01T14:48:48.044Z"
+          "lastSyncedAt": "2026-12-01T15:33:39.804Z"
         }
       ]
     },
