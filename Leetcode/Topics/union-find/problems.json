@@ -5,8 +5,28 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-01T14:34:14.655Z",
+  "updatedAt": "2026-12-01T14:34:48.298Z",
   "problems": [
+    {
+      "frontendId": "399",
+      "title": "Evaluate Division",
+      "slug": "evaluate-division",
+      "problemName": "0399-evaluate-division",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/evaluate-division/",
+      "folderPath": "Leetcode/0399-evaluate-division/",
+      "readmePath": "Leetcode/0399-evaluate-division/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0399-evaluate-division.java",
+          "path": "Leetcode/0399-evaluate-division/0399-evaluate-division.java",
+          "sha": "aebaea3a4582b42c45616abb225316cb87140d8a",
+          "lastSyncedAt": "2026-12-01T14:34:48.298Z"
+        }
+      ]
+    },
     {
       "frontendId": "684",
       "title": "Redundant Connection",
