@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T15:13:13.461Z",
+  "updatedAt": "2026-12-01T15:14:37.510Z",
   "problems": [
+    {
+      "frontendId": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "problemName": "0003-longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "folderPath": "Leetcode/0003-longest-substring-without-repeating-characters/",
+      "readmePath": "Leetcode/0003-longest-substring-without-repeating-characters/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0003-longest-substring-without-repeating-characters.py",
+          "path": "Leetcode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py",
+          "sha": "45965424efd558ec3300890764d86da5e2571169",
+          "lastSyncedAt": "2026-12-01T15:14:37.510Z"
+        }
+      ]
+    },
     {
       "frontendId": "5",
       "title": "Longest Palindromic Substring",
