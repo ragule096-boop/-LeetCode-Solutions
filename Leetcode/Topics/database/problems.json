@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T14:49:48.590Z",
+  "updatedAt": "2026-12-01T14:49:54.135Z",
   "problems": [
     {
       "frontendId": "570",
@@ -144,6 +144,26 @@
           "path": "Leetcode/1581-customer-who-visited-but-did-not-make-any-transactions/1581-customer-who-visited-but-did-not-make-any-transactions.sql",
           "sha": "4d8d88b59b284ad0665c859f792cccf310563ed4",
           "lastSyncedAt": "2026-12-01T14:49:36.811Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1683",
+      "title": "Invalid Tweets",
+      "slug": "invalid-tweets",
+      "problemName": "1683-invalid-tweets",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/invalid-tweets/",
+      "folderPath": "Leetcode/1683-invalid-tweets/",
+      "readmePath": "Leetcode/1683-invalid-tweets/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1683-invalid-tweets.sql",
+          "path": "Leetcode/1683-invalid-tweets/1683-invalid-tweets.sql",
+          "sha": "c25d8614d7f785e22ecf4269bcf96ddb2403d108",
+          "lastSyncedAt": "2026-12-01T14:49:54.135Z"
         }
       ]
     }
