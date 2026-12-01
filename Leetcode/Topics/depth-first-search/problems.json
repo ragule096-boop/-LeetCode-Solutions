@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T15:29:43.271Z",
+  "updatedAt": "2026-12-01T15:30:03.832Z",
   "problems": [
     {
       "frontendId": "79",
@@ -603,7 +603,7 @@
           "filename": "1302-deepest-leaves-sum.java",
           "path": "Leetcode/1302-deepest-leaves-sum/1302-deepest-leaves-sum.java",
           "sha": "e64910737854f90a9eae70fe6970f5d5d16c1f64",
-          "lastSyncedAt": "2026-12-01T14:44:26.954Z"
+          "lastSyncedAt": "2026-12-01T15:30:03.832Z"
         }
       ]
     },
