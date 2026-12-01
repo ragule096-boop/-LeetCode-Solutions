@@ -5,8 +5,28 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T14:41:01.299Z",
+  "updatedAt": "2026-12-01T14:41:19.995Z",
   "problems": [
+    {
+      "frontendId": "101",
+      "title": "Symmetric Tree",
+      "slug": "symmetric-tree",
+      "problemName": "0101-symmetric-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/symmetric-tree/",
+      "folderPath": "Leetcode/0101-symmetric-tree/",
+      "readmePath": "Leetcode/0101-symmetric-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0101-symmetric-tree.java",
+          "path": "Leetcode/0101-symmetric-tree/0101-symmetric-tree.java",
+          "sha": "199bb9a943875a55c763de271e57ccf49ddc6294",
+          "lastSyncedAt": "2026-12-01T14:41:19.995Z"
+        }
+      ]
+    },
     {
       "frontendId": "116",
       "title": "Populating Next Right Pointers in Each Node",
