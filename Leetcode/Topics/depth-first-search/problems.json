@@ -5,8 +5,28 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T14:44:38.707Z",
+  "updatedAt": "2026-12-01T14:45:49.589Z",
   "problems": [
+    {
+      "frontendId": "79",
+      "title": "Word Search",
+      "slug": "word-search",
+      "problemName": "0079-word-search",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/word-search/",
+      "folderPath": "Leetcode/0079-word-search/",
+      "readmePath": "Leetcode/0079-word-search/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0079-word-search.java",
+          "path": "Leetcode/0079-word-search/0079-word-search.java",
+          "sha": "74c86b42e0069ced84f4c7b42935e70bca2453ed",
+          "lastSyncedAt": "2026-12-01T14:45:49.589Z"
+        }
+      ]
+    },
     {
       "frontendId": "98",
       "title": "Validate Binary Search Tree",
