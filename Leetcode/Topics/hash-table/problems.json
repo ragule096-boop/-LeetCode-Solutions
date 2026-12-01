@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T15:41:19.107Z",
+  "updatedAt": "2026-12-01T15:42:54.642Z",
   "problems": [
     {
       "frontendId": "1",
@@ -403,7 +403,7 @@
           "filename": "0387-first-unique-character-in-a-string.py",
           "path": "Leetcode/0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.py",
           "sha": "5102d51e2933b964f378542cb27e5f1a6ca7c938",
-          "lastSyncedAt": "2026-12-01T15:09:38.581Z"
+          "lastSyncedAt": "2026-12-01T15:42:54.642Z"
         }
       ]
     },
