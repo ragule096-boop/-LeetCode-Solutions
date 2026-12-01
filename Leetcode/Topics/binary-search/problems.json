@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T15:00:27.746Z",
+  "updatedAt": "2026-12-01T15:11:25.457Z",
   "problems": [
     {
       "frontendId": "35",
@@ -84,6 +84,26 @@
           "path": "Leetcode/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.py",
           "sha": "e746f24a6ed7b24eb8bb05fd094b4f96c9665056",
           "lastSyncedAt": "2026-12-01T15:00:27.746Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "problemName": "0209-minimum-size-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "folderPath": "Leetcode/0209-minimum-size-subarray-sum/",
+      "readmePath": "Leetcode/0209-minimum-size-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0209-minimum-size-subarray-sum.py",
+          "path": "Leetcode/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.py",
+          "sha": "258c8ae67891a7bce962fdc378ea5b479fa2e67f",
+          "lastSyncedAt": "2026-12-01T15:11:25.457Z"
         }
       ]
     },
