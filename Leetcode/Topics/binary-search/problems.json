@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T14:35:38.198Z",
+  "updatedAt": "2026-12-01T14:36:59.489Z",
   "problems": [
     {
       "frontendId": "668",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0668-kth-smallest-number-in-multiplication-table/0668-kth-smallest-number-in-multiplication-table.java",
           "sha": "d887cace363a1b3206781a64ad90b04789d332dc",
           "lastSyncedAt": "2026-12-01T14:32:53.203Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "981",
+      "title": "Time Based Key-Value Store",
+      "slug": "time-based-key-value-store",
+      "problemName": "0981-time-based-key-value-store",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/time-based-key-value-store/",
+      "folderPath": "Leetcode/0981-time-based-key-value-store/",
+      "readmePath": "Leetcode/0981-time-based-key-value-store/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0981-time-based-key-value-store.java",
+          "path": "Leetcode/0981-time-based-key-value-store/0981-time-based-key-value-store.java",
+          "sha": "bba3d1bb83da1c92c2769b46ac96529346592561",
+          "lastSyncedAt": "2026-12-01T14:36:59.489Z"
         }
       ]
     },
