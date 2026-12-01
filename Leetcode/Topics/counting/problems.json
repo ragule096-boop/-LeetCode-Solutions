@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-01T15:09:38.581Z",
+  "updatedAt": "2026-12-01T15:10:25.841Z",
   "problems": [
     {
       "frontendId": "169",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0169-majority-element/0169-majority-element.py",
           "sha": "1adac08822ca8ab736833358c4c0efe8c272692d",
           "lastSyncedAt": "2026-12-01T14:59:14.479Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "Leetcode/0347-top-k-frequent-elements/",
+      "readmePath": "Leetcode/0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0347-top-k-frequent-elements.py",
+          "path": "Leetcode/0347-top-k-frequent-elements/0347-top-k-frequent-elements.py",
+          "sha": "32a5bceefc1cfa682fb3bf9a4336337523280dea",
+          "lastSyncedAt": "2026-12-01T15:10:25.841Z"
         }
       ]
     },
