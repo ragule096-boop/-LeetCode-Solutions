@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "longest-common-subsequence",
+    "name": "Longest Common Subsequence",
+    "tagId": "122080"
+  },
+  "updatedAt": "2026-12-01T14:57:55.537Z",
+  "problems": [
+    {
+      "frontendId": "1143",
+      "title": "Longest Common Subsequence",
+      "slug": "longest-common-subsequence",
+      "problemName": "1143-longest-common-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/",
+      "folderPath": "Leetcode/1143-longest-common-subsequence/",
+      "readmePath": "Leetcode/1143-longest-common-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1143-longest-common-subsequence.py",
+          "path": "Leetcode/1143-longest-common-subsequence/1143-longest-common-subsequence.py",
+          "sha": "298a318a409633a2e4c475523e2afb384a0ea285",
+          "lastSyncedAt": "2026-12-01T14:57:55.537Z"
+        }
+      ]
+    }
+  ]
+}
