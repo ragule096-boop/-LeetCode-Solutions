@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T15:29:08.527Z",
+  "updatedAt": "2026-12-01T15:29:22.409Z",
   "problems": [
     {
       "frontendId": "100",
@@ -183,7 +183,7 @@
           "filename": "0199-binary-tree-right-side-view.java",
           "path": "Leetcode/0199-binary-tree-right-side-view/0199-binary-tree-right-side-view.java",
           "sha": "f5eed020da7eb7df013c739bc879510356a10393",
-          "lastSyncedAt": "2026-12-01T14:43:34.073Z"
+          "lastSyncedAt": "2026-12-01T15:29:22.409Z"
         }
       ]
     },
