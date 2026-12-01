@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-01T14:57:42.279Z",
+  "updatedAt": "2026-12-01T15:13:03.302Z",
   "problems": [
     {
       "frontendId": "2",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0002-add-two-numbers/0002-add-two-numbers.py",
           "sha": "bfc1d2c282da2af7ca10602ce74841efcc0d5670",
           "lastSyncedAt": "2026-12-01T14:56:43.072Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "21",
+      "title": "Merge Two Sorted Lists",
+      "slug": "merge-two-sorted-lists",
+      "problemName": "0021-merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "folderPath": "Leetcode/0021-merge-two-sorted-lists/",
+      "readmePath": "Leetcode/0021-merge-two-sorted-lists/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0021-merge-two-sorted-lists.py",
+          "path": "Leetcode/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py",
+          "sha": "8bc3951d8e4953bffa038e8a796aa74ffe4450bf",
+          "lastSyncedAt": "2026-12-01T15:13:03.302Z"
         }
       ]
     },
