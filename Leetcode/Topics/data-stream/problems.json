@@ -5,7 +5,7 @@
     "name": "Data Stream",
     "tagId": "61063"
   },
-  "updatedAt": "2026-12-01T14:42:10.862Z",
+  "updatedAt": "2026-12-01T14:48:48.044Z",
   "problems": [
     {
       "frontendId": "933",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0933-number-of-recent-calls/0933-number-of-recent-calls.java",
           "sha": "7f0deb57ddd82fe6c175259750704c7ae903117b",
           "lastSyncedAt": "2026-12-01T14:42:10.862Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1472",
+      "title": "Design Browser History",
+      "slug": "design-browser-history",
+      "problemName": "1472-design-browser-history",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-browser-history/",
+      "folderPath": "Leetcode/1472-design-browser-history/",
+      "readmePath": "Leetcode/1472-design-browser-history/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1472-design-browser-history.java",
+          "path": "Leetcode/1472-design-browser-history/1472-design-browser-history.java",
+          "sha": "835814fc60bbd07355082ef48cdb8998300cda8d",
+          "lastSyncedAt": "2026-12-01T14:48:48.044Z"
         }
       ]
     }
