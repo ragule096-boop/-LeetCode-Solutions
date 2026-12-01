@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T15:15:17.916Z",
+  "updatedAt": "2026-12-01T15:16:14.110Z",
   "problems": [
     {
       "frontendId": "33",
@@ -224,6 +224,26 @@
           "path": "Leetcode/0668-kth-smallest-number-in-multiplication-table/0668-kth-smallest-number-in-multiplication-table.java",
           "sha": "d887cace363a1b3206781a64ad90b04789d332dc",
           "lastSyncedAt": "2026-12-01T14:32:53.203Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "Leetcode/0704-binary-search/",
+      "readmePath": "Leetcode/0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0704-binary-search.py",
+          "path": "Leetcode/0704-binary-search/0704-binary-search.py",
+          "sha": "f9d81d2eb15f9128bfff01a9084771903a0b695c",
+          "lastSyncedAt": "2026-12-01T15:16:14.110Z"
         }
       ]
     },
