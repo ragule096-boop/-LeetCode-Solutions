@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T15:33:39.804Z",
+  "updatedAt": "2026-12-01T15:36:13.357Z",
   "problems": [
     {
       "frontendId": "155",
@@ -103,7 +103,7 @@
           "filename": "0380-insert-delete-getrandom-o1.java",
           "path": "Leetcode/0380-insert-delete-getrandom-o1/0380-insert-delete-getrandom-o1.java",
           "sha": "1027aab03f36a82c2c053f4f980b9c4b9aab1946",
-          "lastSyncedAt": "2026-12-01T14:52:28.737Z"
+          "lastSyncedAt": "2026-12-01T15:36:13.357Z"
         }
       ]
     },
