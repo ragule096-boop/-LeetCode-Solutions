@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T15:15:52.027Z",
+  "updatedAt": "2026-12-01T15:16:43.388Z",
   "problems": [
     {
       "frontendId": "5",
@@ -344,6 +344,26 @@
           "path": "Leetcode/0234-palindrome-linked-list/0234-palindrome-linked-list.java",
           "sha": "56ac555d2c3474f456d3f1c1a7b6887b4a2ec85e",
           "lastSyncedAt": "2026-12-01T14:39:45.779Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "283",
+      "title": "Move Zeroes",
+      "slug": "move-zeroes",
+      "problemName": "0283-move-zeroes",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/move-zeroes/",
+      "folderPath": "Leetcode/0283-move-zeroes/",
+      "readmePath": "Leetcode/0283-move-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0283-move-zeroes.py",
+          "path": "Leetcode/0283-move-zeroes/0283-move-zeroes.py",
+          "sha": "3eaa81f24f14cf65953c2cec7cae55fcadecce60",
+          "lastSyncedAt": "2026-12-01T15:16:43.388Z"
         }
       ]
     },
