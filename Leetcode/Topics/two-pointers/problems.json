@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T14:40:01.202Z",
+  "updatedAt": "2026-12-01T14:41:31.195Z",
   "problems": [
+    {
+      "frontendId": "61",
+      "title": "Rotate List",
+      "slug": "rotate-list",
+      "problemName": "0061-rotate-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-list/",
+      "folderPath": "Leetcode/0061-rotate-list/",
+      "readmePath": "Leetcode/0061-rotate-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0061-rotate-list.java",
+          "path": "Leetcode/0061-rotate-list/0061-rotate-list.java",
+          "sha": "57527ce11dc5a6a93a1a53d56215ce34cba03c8d",
+          "lastSyncedAt": "2026-12-01T14:41:31.195Z"
+        }
+      ]
+    },
     {
       "frontendId": "234",
       "title": "Palindrome Linked List",
