@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-01T14:43:34.073Z",
+  "updatedAt": "2026-12-01T14:43:58.599Z",
   "problems": [
     {
       "frontendId": "98",
@@ -204,6 +204,26 @@
           "path": "Leetcode/0404-sum-of-left-leaves/0404-sum-of-left-leaves.java",
           "sha": "f7cbe5209368dfd617502e43814ca0488f713cd8",
           "lastSyncedAt": "2026-12-01T14:39:31.568Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "449",
+      "title": "Serialize and Deserialize BST",
+      "slug": "serialize-and-deserialize-bst",
+      "problemName": "0449-serialize-and-deserialize-bst",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/serialize-and-deserialize-bst/",
+      "folderPath": "Leetcode/0449-serialize-and-deserialize-bst/",
+      "readmePath": "Leetcode/0449-serialize-and-deserialize-bst/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0449-serialize-and-deserialize-bst.java",
+          "path": "Leetcode/0449-serialize-and-deserialize-bst/0449-serialize-and-deserialize-bst.java",
+          "sha": "cfb47cd75d4170a0aa15c35152459c319b5aaf38",
+          "lastSyncedAt": "2026-12-01T14:43:58.599Z"
         }
       ]
     },
