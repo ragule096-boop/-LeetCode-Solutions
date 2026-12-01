@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T14:54:41.137Z",
+  "updatedAt": "2026-12-01T14:55:02.917Z",
   "problems": [
     {
       "frontendId": "22",
@@ -204,6 +204,26 @@
           "path": "Leetcode/0412-fizz-buzz/0412-fizz-buzz.java",
           "sha": "c44c2ba94846d17f1833d6c51c0a220cc4a4666d",
           "lastSyncedAt": "2026-12-01T14:53:11.788Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "438",
+      "title": "Find All Anagrams in a String",
+      "slug": "find-all-anagrams-in-a-string",
+      "problemName": "0438-find-all-anagrams-in-a-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+      "folderPath": "Leetcode/0438-find-all-anagrams-in-a-string/",
+      "readmePath": "Leetcode/0438-find-all-anagrams-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0438-find-all-anagrams-in-a-string.py",
+          "path": "Leetcode/0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.py",
+          "sha": "eac901222a2fe72e52c869577d7b13862787090a",
+          "lastSyncedAt": "2026-12-01T14:55:02.917Z"
         }
       ]
     },
