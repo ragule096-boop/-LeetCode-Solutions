@@ -5,8 +5,28 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T14:52:56.036Z",
+  "updatedAt": "2026-12-01T14:56:43.072Z",
   "problems": [
+    {
+      "frontendId": "2",
+      "title": "Add Two Numbers",
+      "slug": "add-two-numbers",
+      "problemName": "0002-add-two-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-numbers/",
+      "folderPath": "Leetcode/0002-add-two-numbers/",
+      "readmePath": "Leetcode/0002-add-two-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0002-add-two-numbers.py",
+          "path": "Leetcode/0002-add-two-numbers/0002-add-two-numbers.py",
+          "sha": "bfc1d2c282da2af7ca10602ce74841efcc0d5670",
+          "lastSyncedAt": "2026-12-01T14:56:43.072Z"
+        }
+      ]
+    },
     {
       "frontendId": "19",
       "title": "Remove Nth Node From End of List",
