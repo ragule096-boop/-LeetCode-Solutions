@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:36:28.325Z",
+  "updatedAt": "2026-12-01T14:39:01.762Z",
   "problems": [
     {
       "frontendId": "200",
@@ -164,6 +164,26 @@
           "path": "Leetcode/2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.java",
           "sha": "0cbba4340539cc22a962bd51d5fe0d8a0303736e",
           "lastSyncedAt": "2026-12-01T14:36:28.325Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3550",
+      "title": "Smallest Index With Digit Sum Equal to Index",
+      "slug": "smallest-index-with-digit-sum-equal-to-index",
+      "problemName": "3550-smallest-index-with-digit-sum-equal-to-index",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/",
+      "folderPath": "Leetcode/3550-smallest-index-with-digit-sum-equal-to-index/",
+      "readmePath": "Leetcode/3550-smallest-index-with-digit-sum-equal-to-index/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3550-smallest-index-with-digit-sum-equal-to-index.java",
+          "path": "Leetcode/3550-smallest-index-with-digit-sum-equal-to-index/3550-smallest-index-with-digit-sum-equal-to-index.java",
+          "sha": "48d4c7939d1ae0b3dbbca653108165d75ffbe675",
+          "lastSyncedAt": "2026-12-01T14:39:01.762Z"
         }
       ]
     }
