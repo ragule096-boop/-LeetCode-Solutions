@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T14:39:45.779Z",
+  "updatedAt": "2026-12-01T14:40:01.202Z",
   "problems": [
     {
       "frontendId": "173",
@@ -64,6 +64,26 @@
           "path": "Leetcode/1190-reverse-substrings-between-each-pair-of-parentheses/1190-reverse-substrings-between-each-pair-of-parentheses.java",
           "sha": "1575396f398f8c8ebb4d4e000a8ece1486830fe8",
           "lastSyncedAt": "2026-12-01T14:38:51.290Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2130",
+      "title": "Maximum Twin Sum of a Linked List",
+      "slug": "maximum-twin-sum-of-a-linked-list",
+      "problemName": "2130-maximum-twin-sum-of-a-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/",
+      "folderPath": "Leetcode/2130-maximum-twin-sum-of-a-linked-list/",
+      "readmePath": "Leetcode/2130-maximum-twin-sum-of-a-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2130-maximum-twin-sum-of-a-linked-list.java",
+          "path": "Leetcode/2130-maximum-twin-sum-of-a-linked-list/2130-maximum-twin-sum-of-a-linked-list.java",
+          "sha": "b3960f931cd0fb24ae6920ed59707d765f150a41",
+          "lastSyncedAt": "2026-12-01T14:40:01.202Z"
         }
       ]
     }
