@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T15:12:49.475Z",
+  "updatedAt": "2026-12-01T15:14:49.626Z",
   "problems": [
     {
       "frontendId": "136",
@@ -104,6 +104,26 @@
           "path": "Leetcode/0231-power-of-two/0231-power-of-two.py",
           "sha": "855b94a751faa824447be1aec12d2fda551cb11b",
           "lastSyncedAt": "2026-12-01T14:57:42.279Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "260",
+      "title": "Single Number III",
+      "slug": "single-number-iii",
+      "problemName": "0260-single-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number-iii/",
+      "folderPath": "Leetcode/0260-single-number-iii/",
+      "readmePath": "Leetcode/0260-single-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0260-single-number-iii.py",
+          "path": "Leetcode/0260-single-number-iii/0260-single-number-iii.py",
+          "sha": "148c3925cc4a3948f3956af76842c9ccda5725f5",
+          "lastSyncedAt": "2026-12-01T15:14:49.626Z"
         }
       ]
     }
