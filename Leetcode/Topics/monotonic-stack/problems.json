@@ -5,8 +5,28 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-01T14:56:09.779Z",
+  "updatedAt": "2026-12-01T15:13:38.989Z",
   "problems": [
+    {
+      "frontendId": "42",
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "problemName": "0042-trapping-rain-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+      "folderPath": "Leetcode/0042-trapping-rain-water/",
+      "readmePath": "Leetcode/0042-trapping-rain-water/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0042-trapping-rain-water.py",
+          "path": "Leetcode/0042-trapping-rain-water/0042-trapping-rain-water.py",
+          "sha": "8fd0b69c662c4f1383ae0ca693e0bf679a25443e",
+          "lastSyncedAt": "2026-12-01T15:13:38.989Z"
+        }
+      ]
+    },
     {
       "frontendId": "739",
       "title": "Daily Temperatures",
