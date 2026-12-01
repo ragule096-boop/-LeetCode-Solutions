@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:59:14.479Z",
+  "updatedAt": "2026-12-01T14:59:49.456Z",
   "problems": [
     {
       "frontendId": "35",
@@ -284,6 +284,26 @@
           "path": "Leetcode/0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.py",
           "sha": "0eb88f955ed23cdf1ee117b99f82d8794a597a08",
           "lastSyncedAt": "2026-12-01T14:58:18.261Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "134",
+      "title": "Gas Station",
+      "slug": "gas-station",
+      "problemName": "0134-gas-station",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/gas-station/",
+      "folderPath": "Leetcode/0134-gas-station/",
+      "readmePath": "Leetcode/0134-gas-station/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0134-gas-station.py",
+          "path": "Leetcode/0134-gas-station/0134-gas-station.py",
+          "sha": "c467e6f8e76562f8884f2448ae79bca6481c466b",
+          "lastSyncedAt": "2026-12-01T14:59:49.456Z"
         }
       ]
     },
