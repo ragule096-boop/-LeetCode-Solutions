@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "two-pointers",
+    "name": "Two Pointers",
+    "tagId": "9"
+  },
+  "updatedAt": "2026-12-01T14:35:38.198Z",
+  "problems": [
+    {
+      "frontendId": "2300",
+      "title": "Successful Pairs of Spells and Potions",
+      "slug": "successful-pairs-of-spells-and-potions",
+      "problemName": "2300-successful-pairs-of-spells-and-potions",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/successful-pairs-of-spells-and-potions/",
+      "folderPath": "Leetcode/2300-successful-pairs-of-spells-and-potions/",
+      "readmePath": "Leetcode/2300-successful-pairs-of-spells-and-potions/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2300-successful-pairs-of-spells-and-potions.java",
+          "path": "Leetcode/2300-successful-pairs-of-spells-and-potions/2300-successful-pairs-of-spells-and-potions.java",
+          "sha": "c5e22e445ef62ba710e472431542992e28a0e724",
+          "lastSyncedAt": "2026-12-01T14:35:38.198Z"
+        }
+      ]
+    }
+  ]
+}
