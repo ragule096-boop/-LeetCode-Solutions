@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bidirectional-search",
+    "name": "Bidirectional Search",
+    "tagId": "97547"
+  },
+  "updatedAt": "2026-12-01T14:38:17.394Z",
+  "problems": [
+    {
+      "frontendId": "127",
+      "title": "Word Ladder",
+      "slug": "word-ladder",
+      "problemName": "0127-word-ladder",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/word-ladder/",
+      "folderPath": "Leetcode/0127-word-ladder/",
+      "readmePath": "Leetcode/0127-word-ladder/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0127-word-ladder.java",
+          "path": "Leetcode/0127-word-ladder/0127-word-ladder.java",
+          "sha": "9b21d5ac27b7d1893b94866caac7e084c6d28663",
+          "lastSyncedAt": "2026-12-01T14:38:17.394Z"
+        }
+      ]
+    }
+  ]
+}
