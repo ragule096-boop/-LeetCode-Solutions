@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T15:34:43.514Z",
+  "updatedAt": "2026-12-01T15:34:47.870Z",
   "problems": [
     {
       "frontendId": "175",
@@ -63,7 +63,7 @@
           "filename": "0181-employees-earning-more-than-their-managers.sql",
           "path": "Leetcode/0181-employees-earning-more-than-their-managers/0181-employees-earning-more-than-their-managers.sql",
           "sha": "2bcbe3acc62e67e285902f0a7144e961fa9f92d4",
-          "lastSyncedAt": "2026-12-01T14:50:40.165Z"
+          "lastSyncedAt": "2026-12-01T15:34:47.870Z"
         }
       ]
     },
