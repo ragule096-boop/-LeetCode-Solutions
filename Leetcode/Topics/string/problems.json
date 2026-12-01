@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T14:57:07.247Z",
+  "updatedAt": "2026-12-01T14:57:55.537Z",
   "problems": [
     {
       "frontendId": "22",
@@ -304,6 +304,26 @@
           "path": "Leetcode/0981-time-based-key-value-store/0981-time-based-key-value-store.java",
           "sha": "bba3d1bb83da1c92c2769b46ac96529346592561",
           "lastSyncedAt": "2026-12-01T14:36:59.489Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1143",
+      "title": "Longest Common Subsequence",
+      "slug": "longest-common-subsequence",
+      "problemName": "1143-longest-common-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-subsequence/",
+      "folderPath": "Leetcode/1143-longest-common-subsequence/",
+      "readmePath": "Leetcode/1143-longest-common-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1143-longest-common-subsequence.py",
+          "path": "Leetcode/1143-longest-common-subsequence/1143-longest-common-subsequence.py",
+          "sha": "298a318a409633a2e4c475523e2afb384a0ea285",
+          "lastSyncedAt": "2026-12-01T14:57:55.537Z"
         }
       ]
     },
