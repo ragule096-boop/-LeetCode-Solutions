@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T15:16:59.361Z",
+  "updatedAt": "2026-12-01T15:20:20.351Z",
   "problems": [
     {
       "frontendId": "2",
@@ -343,7 +343,7 @@
           "filename": "0668-kth-smallest-number-in-multiplication-table.java",
           "path": "Leetcode/0668-kth-smallest-number-in-multiplication-table/0668-kth-smallest-number-in-multiplication-table.java",
           "sha": "d887cace363a1b3206781a64ad90b04789d332dc",
-          "lastSyncedAt": "2026-12-01T14:32:53.203Z"
+          "lastSyncedAt": "2026-12-01T15:20:20.351Z"
         }
       ]
     },
