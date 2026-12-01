@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-01T14:53:43.917Z",
+  "updatedAt": "2026-12-01T15:23:55.805Z",
   "problems": [
     {
       "frontendId": "94",
@@ -383,7 +383,7 @@
           "filename": "0450-delete-node-in-a-bst.java",
           "path": "Leetcode/0450-delete-node-in-a-bst/0450-delete-node-in-a-bst.java",
           "sha": "a4c0f0e08afa80c7ca1b7a5a7f92b56f22a58da1",
-          "lastSyncedAt": "2026-12-01T14:36:44.655Z"
+          "lastSyncedAt": "2026-12-01T15:23:55.805Z"
         }
       ]
     },
