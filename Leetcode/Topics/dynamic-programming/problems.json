@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T15:24:35.892Z",
+  "updatedAt": "2026-12-01T15:32:04.781Z",
   "problems": [
     {
       "frontendId": "5",
@@ -243,7 +243,7 @@
           "filename": "0152-maximum-product-subarray.java",
           "path": "Leetcode/0152-maximum-product-subarray/0152-maximum-product-subarray.java",
           "sha": "026a098acdec86215758317a6da30e55ea67d543",
-          "lastSyncedAt": "2026-12-01T14:46:56.952Z"
+          "lastSyncedAt": "2026-12-01T15:32:04.781Z"
         }
       ]
     },
