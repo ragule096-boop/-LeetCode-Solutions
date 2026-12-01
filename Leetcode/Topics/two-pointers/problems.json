@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T14:45:33.752Z",
+  "updatedAt": "2026-12-01T14:45:41.904Z",
   "problems": [
+    {
+      "frontendId": "19",
+      "title": "Remove Nth Node From End of List",
+      "slug": "remove-nth-node-from-end-of-list",
+      "problemName": "0019-remove-nth-node-from-end-of-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+      "folderPath": "Leetcode/0019-remove-nth-node-from-end-of-list/",
+      "readmePath": "Leetcode/0019-remove-nth-node-from-end-of-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0019-remove-nth-node-from-end-of-list.java",
+          "path": "Leetcode/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
+          "sha": "027fc7d22eb62b3066ba426175b907f0aa7190f6",
+          "lastSyncedAt": "2026-12-01T14:45:41.904Z"
+        }
+      ]
+    },
     {
       "frontendId": "61",
       "title": "Rotate List",
