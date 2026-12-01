@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:35:55.634Z",
+  "updatedAt": "2026-12-01T14:36:28.325Z",
   "problems": [
     {
       "frontendId": "200",
@@ -144,6 +144,26 @@
           "path": "Leetcode/2300-successful-pairs-of-spells-and-potions/2300-successful-pairs-of-spells-and-potions.java",
           "sha": "c5e22e445ef62ba710e472431542992e28a0e724",
           "lastSyncedAt": "2026-12-01T14:35:38.198Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2574",
+      "title": "Left and Right Sum Differences",
+      "slug": "left-and-right-sum-differences",
+      "problemName": "2574-left-and-right-sum-differences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/left-and-right-sum-differences/",
+      "folderPath": "Leetcode/2574-left-and-right-sum-differences/",
+      "readmePath": "Leetcode/2574-left-and-right-sum-differences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2574-left-and-right-sum-differences.java",
+          "path": "Leetcode/2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.java",
+          "sha": "0cbba4340539cc22a962bd51d5fe0d8a0303736e",
+          "lastSyncedAt": "2026-12-01T14:36:28.325Z"
         }
       ]
     }
