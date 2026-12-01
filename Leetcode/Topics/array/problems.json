@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T15:47:28.149Z",
+  "updatedAt": "2026-12-01T15:47:35.502Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1383,7 +1383,7 @@
           "filename": "1431-kids-with-the-greatest-number-of-candies.py",
           "path": "Leetcode/1431-kids-with-the-greatest-number-of-candies/1431-kids-with-the-greatest-number-of-candies.py",
           "sha": "173941570b570d6f7b7bdb0266f8c5a656cae449",
-          "lastSyncedAt": "2026-12-01T15:15:38.382Z"
+          "lastSyncedAt": "2026-12-01T15:47:35.502Z"
         }
       ]
     },
