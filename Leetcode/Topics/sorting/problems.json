@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-01T14:32:27.810Z",
+  "updatedAt": "2026-12-01T14:34:14.655Z",
   "problems": [
+    {
+      "frontendId": "721",
+      "title": "Accounts Merge",
+      "slug": "accounts-merge",
+      "problemName": "0721-accounts-merge",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/accounts-merge/",
+      "folderPath": "Leetcode/0721-accounts-merge/",
+      "readmePath": "Leetcode/0721-accounts-merge/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0721-accounts-merge.java",
+          "path": "Leetcode/0721-accounts-merge/0721-accounts-merge.java",
+          "sha": "0f9d2e117b9530d7301f5fdd57091cbb3958a2db",
+          "lastSyncedAt": "2026-12-01T14:34:14.655Z"
+        }
+      ]
+    },
     {
       "frontendId": "1268",
       "title": "Search Suggestions System",
