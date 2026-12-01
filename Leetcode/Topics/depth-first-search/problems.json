@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T15:36:55.109Z",
+  "updatedAt": "2026-12-01T15:37:04.956Z",
   "problems": [
     {
       "frontendId": "79",
@@ -43,7 +43,7 @@
           "filename": "0094-binary-tree-inorder-traversal.java",
           "path": "Leetcode/0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.java",
           "sha": "a27d24e37c6b7b1a810bed047e1ec5cc1f311dd4",
-          "lastSyncedAt": "2026-12-01T14:53:43.917Z"
+          "lastSyncedAt": "2026-12-01T15:37:04.956Z"
         }
       ]
     },
