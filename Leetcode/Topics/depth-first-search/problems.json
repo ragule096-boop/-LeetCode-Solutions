@@ -5,8 +5,28 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T14:35:21.048Z",
+  "updatedAt": "2026-12-01T14:35:55.634Z",
   "problems": [
+    {
+      "frontendId": "200",
+      "title": "Number of Islands",
+      "slug": "number-of-islands",
+      "problemName": "0200-number-of-islands",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-islands/",
+      "folderPath": "Leetcode/0200-number-of-islands/",
+      "readmePath": "Leetcode/0200-number-of-islands/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0200-number-of-islands.java",
+          "path": "Leetcode/0200-number-of-islands/0200-number-of-islands.java",
+          "sha": "9f1d99b05b8dfd378d7af031b2a0e6c38a0aa523",
+          "lastSyncedAt": "2026-12-01T14:35:55.634Z"
+        }
+      ]
+    },
     {
       "frontendId": "399",
       "title": "Evaluate Division",
