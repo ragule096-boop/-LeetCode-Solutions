@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T15:10:48.339Z",
+  "updatedAt": "2026-12-01T15:10:58.161Z",
   "problems": [
+    {
+      "frontendId": "14",
+      "title": "Longest Common Prefix",
+      "slug": "longest-common-prefix",
+      "problemName": "0014-longest-common-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-common-prefix/",
+      "folderPath": "Leetcode/0014-longest-common-prefix/",
+      "readmePath": "Leetcode/0014-longest-common-prefix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0014-longest-common-prefix.py",
+          "path": "Leetcode/0014-longest-common-prefix/0014-longest-common-prefix.py",
+          "sha": "657fe9385200c5bab51a85b298180a2fdd2eb758",
+          "lastSyncedAt": "2026-12-01T15:10:58.161Z"
+        }
+      ]
+    },
     {
       "frontendId": "35",
       "title": "Search Insert Position",
