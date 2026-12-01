@@ -5,8 +5,28 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-01T14:33:28.979Z",
+  "updatedAt": "2026-12-01T14:33:51.183Z",
   "problems": [
+    {
+      "frontendId": "684",
+      "title": "Redundant Connection",
+      "slug": "redundant-connection",
+      "problemName": "0684-redundant-connection",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/redundant-connection/",
+      "folderPath": "Leetcode/0684-redundant-connection/",
+      "readmePath": "Leetcode/0684-redundant-connection/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0684-redundant-connection.java",
+          "path": "Leetcode/0684-redundant-connection/0684-redundant-connection.java",
+          "sha": "cbc203c78ba20e89c0af2661cb09871d76be173c",
+          "lastSyncedAt": "2026-12-01T14:33:51.183Z"
+        }
+      ]
+    },
     {
       "frontendId": "695",
       "title": "Max Area of Island",
