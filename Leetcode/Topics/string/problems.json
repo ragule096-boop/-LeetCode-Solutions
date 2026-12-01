@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T15:09:38.581Z",
+  "updatedAt": "2026-12-01T15:09:53.327Z",
   "problems": [
     {
       "frontendId": "5",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.py",
           "sha": "d1227364bb9b0f3bb0235dde2361a07197b2dbbe",
           "lastSyncedAt": "2026-12-01T14:58:48.511Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "12",
+      "title": "Integer to Roman",
+      "slug": "integer-to-roman",
+      "problemName": "0012-integer-to-roman",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-to-roman/",
+      "folderPath": "Leetcode/0012-integer-to-roman/",
+      "readmePath": "Leetcode/0012-integer-to-roman/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0012-integer-to-roman.py",
+          "path": "Leetcode/0012-integer-to-roman/0012-integer-to-roman.py",
+          "sha": "e063ac8d6d96232f8f678f3b199ce58c09101e49",
+          "lastSyncedAt": "2026-12-01T15:09:53.327Z"
         }
       ]
     },
