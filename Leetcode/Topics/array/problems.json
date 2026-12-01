@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T15:09:05.044Z",
+  "updatedAt": "2026-12-01T15:09:13.542Z",
   "problems": [
     {
       "frontendId": "35",
@@ -484,6 +484,26 @@
           "path": "Leetcode/0213-house-robber-ii/0213-house-robber-ii.py",
           "sha": "001ea304b0c92caafd2169a30f2a71356de1592e",
           "lastSyncedAt": "2026-12-01T15:00:09.303Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "215",
+      "title": "Kth Largest Element in an Array",
+      "slug": "kth-largest-element-in-an-array",
+      "problemName": "0215-kth-largest-element-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+      "folderPath": "Leetcode/0215-kth-largest-element-in-an-array/",
+      "readmePath": "Leetcode/0215-kth-largest-element-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0215-kth-largest-element-in-an-array.py",
+          "path": "Leetcode/0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.py",
+          "sha": "1a928cc26af9d4bd84cb787f2002a537f98ce691",
+          "lastSyncedAt": "2026-12-01T15:09:13.542Z"
         }
       ]
     },
