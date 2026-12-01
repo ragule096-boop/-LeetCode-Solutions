@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "breadth-first-search",
+    "name": "Breadth-First Search",
+    "tagId": "22"
+  },
+  "updatedAt": "2026-12-01T14:33:03.018Z",
+  "problems": [
+    {
+      "frontendId": "695",
+      "title": "Max Area of Island",
+      "slug": "max-area-of-island",
+      "problemName": "0695-max-area-of-island",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-area-of-island/",
+      "folderPath": "Leetcode/0695-max-area-of-island/",
+      "readmePath": "Leetcode/0695-max-area-of-island/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0695-max-area-of-island.java",
+          "path": "Leetcode/0695-max-area-of-island/0695-max-area-of-island.java",
+          "sha": "36977edf1d8fbdefd344119a3432b4e970ff7355",
+          "lastSyncedAt": "2026-12-01T14:33:03.018Z"
+        }
+      ]
+    }
+  ]
+}
