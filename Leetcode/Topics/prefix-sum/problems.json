@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-01T15:13:56.001Z",
+  "updatedAt": "2026-12-01T15:23:46.057Z",
   "problems": [
     {
       "frontendId": "209",
@@ -103,7 +103,7 @@
           "filename": "2574-left-and-right-sum-differences.java",
           "path": "Leetcode/2574-left-and-right-sum-differences/2574-left-and-right-sum-differences.java",
           "sha": "0cbba4340539cc22a962bd51d5fe0d8a0303736e",
-          "lastSyncedAt": "2026-12-01T14:36:28.325Z"
+          "lastSyncedAt": "2026-12-01T15:23:46.057Z"
         }
       ]
     }
