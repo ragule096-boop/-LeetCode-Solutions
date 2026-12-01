@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T14:52:28.737Z",
+  "updatedAt": "2026-12-01T14:53:01.828Z",
   "problems": [
     {
       "frontendId": "36",
@@ -204,6 +204,26 @@
           "path": "Leetcode/0981-time-based-key-value-store/0981-time-based-key-value-store.java",
           "sha": "bba3d1bb83da1c92c2769b46ac96529346592561",
           "lastSyncedAt": "2026-12-01T14:36:59.489Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1207",
+      "title": "Unique Number of Occurrences",
+      "slug": "unique-number-of-occurrences",
+      "problemName": "1207-unique-number-of-occurrences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-number-of-occurrences/",
+      "folderPath": "Leetcode/1207-unique-number-of-occurrences/",
+      "readmePath": "Leetcode/1207-unique-number-of-occurrences/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1207-unique-number-of-occurrences.java",
+          "path": "Leetcode/1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.java",
+          "sha": "cacb8e9ff96efc32614e358ddeb51a4a42c41363",
+          "lastSyncedAt": "2026-12-01T14:53:01.828Z"
         }
       ]
     },
