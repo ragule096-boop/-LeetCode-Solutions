@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T14:51:43.167Z",
+  "updatedAt": "2026-12-01T14:52:28.737Z",
   "problems": [
     {
       "frontendId": "66",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0273-integer-to-english-words/0273-integer-to-english-words.java",
           "sha": "a0db7f870a35a0d94ec27d62f76709d964ea87cf",
           "lastSyncedAt": "2026-12-01T14:46:45.913Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "380",
+      "title": "Insert Delete GetRandom O(1)",
+      "slug": "insert-delete-getrandom-o1",
+      "problemName": "0380-insert-delete-getrandom-o1",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/insert-delete-getrandom-o1/",
+      "folderPath": "Leetcode/0380-insert-delete-getrandom-o1/",
+      "readmePath": "Leetcode/0380-insert-delete-getrandom-o1/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0380-insert-delete-getrandom-o1.java",
+          "path": "Leetcode/0380-insert-delete-getrandom-o1/0380-insert-delete-getrandom-o1.java",
+          "sha": "1027aab03f36a82c2c053f4f980b9c4b9aab1946",
+          "lastSyncedAt": "2026-12-01T14:52:28.737Z"
         }
       ]
     },
