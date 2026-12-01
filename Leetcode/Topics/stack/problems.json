@@ -5,8 +5,28 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T14:40:01.202Z",
+  "updatedAt": "2026-12-01T14:42:00.704Z",
   "problems": [
+    {
+      "frontendId": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "problemName": "0155-min-stack",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+      "folderPath": "Leetcode/0155-min-stack/",
+      "readmePath": "Leetcode/0155-min-stack/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0155-min-stack.java",
+          "path": "Leetcode/0155-min-stack/0155-min-stack.java",
+          "sha": "b5490218a2943011d096896e647fa106bb317435",
+          "lastSyncedAt": "2026-12-01T14:42:00.704Z"
+        }
+      ]
+    },
     {
       "frontendId": "173",
       "title": "Binary Search Tree Iterator",
