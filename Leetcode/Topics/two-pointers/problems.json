@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T15:11:59.687Z",
+  "updatedAt": "2026-12-01T15:12:23.122Z",
   "problems": [
     {
       "frontendId": "5",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0005-longest-palindromic-substring/0005-longest-palindromic-substring.py",
           "sha": "d1227364bb9b0f3bb0235dde2361a07197b2dbbe",
           "lastSyncedAt": "2026-12-01T14:58:48.511Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "15",
+      "title": "3Sum",
+      "slug": "3sum",
+      "problemName": "0015-3sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum/",
+      "folderPath": "Leetcode/0015-3sum/",
+      "readmePath": "Leetcode/0015-3sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0015-3sum.py",
+          "path": "Leetcode/0015-3sum/0015-3sum.py",
+          "sha": "41431c6a3bd81fc52577742d978070a43e878205",
+          "lastSyncedAt": "2026-12-01T15:12:23.122Z"
         }
       ]
     },
