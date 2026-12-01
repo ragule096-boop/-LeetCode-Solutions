@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-01T14:43:09.291Z",
+  "updatedAt": "2026-12-01T14:43:17.878Z",
   "problems": [
     {
       "frontendId": "98",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0235-lowest-common-ancestor-of-a-binary-search-tree/0235-lowest-common-ancestor-of-a-binary-search-tree.java",
           "sha": "e8ac3fcd2b32ebae38863421cd16481f5d63424f",
           "lastSyncedAt": "2026-12-01T14:41:38.685Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "297",
+      "title": "Serialize and Deserialize Binary Tree",
+      "slug": "serialize-and-deserialize-binary-tree",
+      "problemName": "0297-serialize-and-deserialize-binary-tree",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+      "folderPath": "Leetcode/0297-serialize-and-deserialize-binary-tree/",
+      "readmePath": "Leetcode/0297-serialize-and-deserialize-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0297-serialize-and-deserialize-binary-tree.java",
+          "path": "Leetcode/0297-serialize-and-deserialize-binary-tree/0297-serialize-and-deserialize-binary-tree.java",
+          "sha": "80c020adb50d1acba229071f609229161192fbd1",
+          "lastSyncedAt": "2026-12-01T14:43:17.878Z"
         }
       ]
     },
