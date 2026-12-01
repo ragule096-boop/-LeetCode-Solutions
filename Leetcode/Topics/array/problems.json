@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:43:45.917Z",
+  "updatedAt": "2026-12-01T14:44:49.073Z",
   "problems": [
     {
       "frontendId": "36",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0036-valid-sudoku/0036-valid-sudoku.java",
           "sha": "adcea24b0334fbf3d9f5d3ed07d89f11df620206",
           "lastSyncedAt": "2026-12-01T14:40:44.739Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "57",
+      "title": "Insert Interval",
+      "slug": "insert-interval",
+      "problemName": "0057-insert-interval",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/insert-interval/",
+      "folderPath": "Leetcode/0057-insert-interval/",
+      "readmePath": "Leetcode/0057-insert-interval/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0057-insert-interval.java",
+          "path": "Leetcode/0057-insert-interval/0057-insert-interval.java",
+          "sha": "748edfe3d283fc2159f50bd9bd8971f96f02fb26",
+          "lastSyncedAt": "2026-12-01T14:44:49.073Z"
         }
       ]
     },
