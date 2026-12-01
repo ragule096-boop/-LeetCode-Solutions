@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:40:44.739Z",
+  "updatedAt": "2026-12-01T14:42:39.184Z",
   "problems": [
     {
       "frontendId": "36",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0036-valid-sudoku/0036-valid-sudoku.java",
           "sha": "adcea24b0334fbf3d9f5d3ed07d89f11df620206",
           "lastSyncedAt": "2026-12-01T14:40:44.739Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "179",
+      "title": "Largest Number",
+      "slug": "largest-number",
+      "problemName": "0179-largest-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-number/",
+      "folderPath": "Leetcode/0179-largest-number/",
+      "readmePath": "Leetcode/0179-largest-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0179-largest-number.java",
+          "path": "Leetcode/0179-largest-number/0179-largest-number.java",
+          "sha": "433c16c55eaa10ea91be2d516ed1bef96ef81db7",
+          "lastSyncedAt": "2026-12-01T14:42:39.184Z"
         }
       ]
     },
