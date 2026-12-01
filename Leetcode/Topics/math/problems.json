@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T14:53:11.788Z",
+  "updatedAt": "2026-12-01T14:54:48.613Z",
   "problems": [
+    {
+      "frontendId": "62",
+      "title": "Unique Paths",
+      "slug": "unique-paths",
+      "problemName": "0062-unique-paths",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-paths/",
+      "folderPath": "Leetcode/0062-unique-paths/",
+      "readmePath": "Leetcode/0062-unique-paths/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0062-unique-paths.py",
+          "path": "Leetcode/0062-unique-paths/0062-unique-paths.py",
+          "sha": "26b3b41648b51b5cd9146c285f1868d57c432775",
+          "lastSyncedAt": "2026-12-01T14:54:48.613Z"
+        }
+      ]
+    },
     {
       "frontendId": "66",
       "title": "Plus One",
