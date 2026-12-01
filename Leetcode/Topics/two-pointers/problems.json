@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T14:54:41.137Z",
+  "updatedAt": "2026-12-01T14:55:16.027Z",
   "problems": [
     {
       "frontendId": "19",
@@ -164,6 +164,26 @@
           "path": "Leetcode/0653-two-sum-iv-input-is-a-bst/0653-two-sum-iv-input-is-a-bst.java",
           "sha": "c75b7af231d9e78a482da5370b53b0bf127388e0",
           "lastSyncedAt": "2026-12-01T14:37:13.883Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "905",
+      "title": "Sort Array By Parity",
+      "slug": "sort-array-by-parity",
+      "problemName": "0905-sort-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity/",
+      "folderPath": "Leetcode/0905-sort-array-by-parity/",
+      "readmePath": "Leetcode/0905-sort-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0905-sort-array-by-parity.py",
+          "path": "Leetcode/0905-sort-array-by-parity/0905-sort-array-by-parity.py",
+          "sha": "945553a568b483486f412b387d974ec975d22ef8",
+          "lastSyncedAt": "2026-12-01T14:55:16.027Z"
         }
       ]
     },
