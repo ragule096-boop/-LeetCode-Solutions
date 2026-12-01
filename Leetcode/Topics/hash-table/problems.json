@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T14:58:18.261Z",
+  "updatedAt": "2026-12-01T14:59:14.479Z",
   "problems": [
     {
       "frontendId": "36",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
           "sha": "353fe0fb845ec5d8a540fc8eeacff55290e4a67c",
           "lastSyncedAt": "2026-12-01T14:47:22.804Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "Leetcode/0169-majority-element/",
+      "readmePath": "Leetcode/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0169-majority-element.py",
+          "path": "Leetcode/0169-majority-element/0169-majority-element.py",
+          "sha": "1adac08822ca8ab736833358c4c0efe8c272692d",
+          "lastSyncedAt": "2026-12-01T14:59:14.479Z"
         }
       ]
     },
