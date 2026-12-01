@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T15:10:13.655Z",
+  "updatedAt": "2026-12-01T15:10:25.841Z",
   "problems": [
     {
       "frontendId": "35",
@@ -524,6 +524,26 @@
           "path": "Leetcode/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.py",
           "sha": "2f11856e7bff11806ca72d0e12722d00cd849810",
           "lastSyncedAt": "2026-12-01T14:55:50.156Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "Leetcode/0347-top-k-frequent-elements/",
+      "readmePath": "Leetcode/0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0347-top-k-frequent-elements.py",
+          "path": "Leetcode/0347-top-k-frequent-elements/0347-top-k-frequent-elements.py",
+          "sha": "32a5bceefc1cfa682fb3bf9a4336337523280dea",
+          "lastSyncedAt": "2026-12-01T15:10:25.841Z"
         }
       ]
     },
