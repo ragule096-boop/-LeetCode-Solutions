@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T15:11:38.675Z",
+  "updatedAt": "2026-12-01T15:11:47.788Z",
   "problems": [
     {
       "frontendId": "5",
@@ -104,6 +104,26 @@
           "path": "Leetcode/0062-unique-paths/0062-unique-paths.py",
           "sha": "26b3b41648b51b5cd9146c285f1868d57c432775",
           "lastSyncedAt": "2026-12-01T14:54:48.613Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "70",
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "problemName": "0070-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/",
+      "folderPath": "Leetcode/0070-climbing-stairs/",
+      "readmePath": "Leetcode/0070-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0070-climbing-stairs.py",
+          "path": "Leetcode/0070-climbing-stairs/0070-climbing-stairs.py",
+          "sha": "df3f36824ad9c2f18429ecdaa6922baa1c99c9cf",
+          "lastSyncedAt": "2026-12-01T15:11:47.788Z"
         }
       ]
     },
