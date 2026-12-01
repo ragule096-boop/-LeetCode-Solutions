@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T14:38:51.290Z",
+  "updatedAt": "2026-12-01T14:40:22.744Z",
   "problems": [
     {
       "frontendId": "22",
@@ -144,6 +144,26 @@
           "path": "Leetcode/1268-search-suggestions-system/1268-search-suggestions-system.java",
           "sha": "58065e630d03133e78c35a32db4847b1714b32e0",
           "lastSyncedAt": "2026-12-01T14:32:27.810Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2904",
+      "title": "Shortest and Lexicographically Smallest Beautiful String",
+      "slug": "shortest-and-lexicographically-smallest-beautiful-string",
+      "problemName": "2904-shortest-and-lexicographically-smallest-beautiful-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/shortest-and-lexicographically-smallest-beautiful-string/",
+      "folderPath": "Leetcode/2904-shortest-and-lexicographically-smallest-beautiful-string/",
+      "readmePath": "Leetcode/2904-shortest-and-lexicographically-smallest-beautiful-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2904-shortest-and-lexicographically-smallest-beautiful-string.java",
+          "path": "Leetcode/2904-shortest-and-lexicographically-smallest-beautiful-string/2904-shortest-and-lexicographically-smallest-beautiful-string.java",
+          "sha": "b1d76063cab21ef15163f58e9ac4376807badc3f",
+          "lastSyncedAt": "2026-12-01T14:40:22.744Z"
         }
       ]
     },
