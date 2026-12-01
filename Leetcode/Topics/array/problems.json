@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "array",
+    "name": "Array",
+    "tagId": "5"
+  },
+  "updatedAt": "2026-12-01T14:32:27.810Z",
+  "problems": [
+    {
+      "frontendId": "1268",
+      "title": "Search Suggestions System",
+      "slug": "search-suggestions-system",
+      "problemName": "1268-search-suggestions-system",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-suggestions-system/",
+      "folderPath": "Leetcode/1268-search-suggestions-system/",
+      "readmePath": "Leetcode/1268-search-suggestions-system/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1268-search-suggestions-system.java",
+          "path": "Leetcode/1268-search-suggestions-system/1268-search-suggestions-system.java",
+          "sha": "58065e630d03133e78c35a32db4847b1714b32e0",
+          "lastSyncedAt": "2026-12-01T14:32:27.810Z"
+        }
+      ]
+    }
+  ]
+}
