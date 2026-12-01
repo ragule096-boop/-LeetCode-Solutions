@@ -5,8 +5,28 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T14:36:59.489Z",
+  "updatedAt": "2026-12-01T14:37:55.672Z",
   "problems": [
+    {
+      "frontendId": "173",
+      "title": "Binary Search Tree Iterator",
+      "slug": "binary-search-tree-iterator",
+      "problemName": "0173-binary-search-tree-iterator",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search-tree-iterator/",
+      "folderPath": "Leetcode/0173-binary-search-tree-iterator/",
+      "readmePath": "Leetcode/0173-binary-search-tree-iterator/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0173-binary-search-tree-iterator.java",
+          "path": "Leetcode/0173-binary-search-tree-iterator/0173-binary-search-tree-iterator.java",
+          "sha": "672a2e49e6241e341a195d737907375c5e80c84c",
+          "lastSyncedAt": "2026-12-01T14:37:55.672Z"
+        }
+      ]
+    },
     {
       "frontendId": "981",
       "title": "Time Based Key-Value Store",
