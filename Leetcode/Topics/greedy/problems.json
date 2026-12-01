@@ -5,8 +5,28 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-01T14:59:58.262Z",
+  "updatedAt": "2026-12-01T15:15:06.957Z",
   "problems": [
+    {
+      "frontendId": "11",
+      "title": "Container With Most Water",
+      "slug": "container-with-most-water",
+      "problemName": "0011-container-with-most-water",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/container-with-most-water/",
+      "folderPath": "Leetcode/0011-container-with-most-water/",
+      "readmePath": "Leetcode/0011-container-with-most-water/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0011-container-with-most-water.py",
+          "path": "Leetcode/0011-container-with-most-water/0011-container-with-most-water.py",
+          "sha": "cfbe760adb23e0c78ec9b0b643e619b11cf910bc",
+          "lastSyncedAt": "2026-12-01T15:15:06.957Z"
+        }
+      ]
+    },
     {
       "frontendId": "45",
       "title": "Jump Game II",
