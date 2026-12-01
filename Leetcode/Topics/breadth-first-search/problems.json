@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T14:47:50.768Z",
+  "updatedAt": "2026-12-01T14:50:51.046Z",
   "problems": [
     {
       "frontendId": "101",
@@ -84,6 +84,26 @@
           "path": "Leetcode/0127-word-ladder/0127-word-ladder.java",
           "sha": "9b21d5ac27b7d1893b94866caac7e084c6d28663",
           "lastSyncedAt": "2026-12-01T14:38:17.394Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "133",
+      "title": "Clone Graph",
+      "slug": "clone-graph",
+      "problemName": "0133-clone-graph",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/clone-graph/",
+      "folderPath": "Leetcode/0133-clone-graph/",
+      "readmePath": "Leetcode/0133-clone-graph/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0133-clone-graph.java",
+          "path": "Leetcode/0133-clone-graph/0133-clone-graph.java",
+          "sha": "546e15600001660b042577cf94227a4850fc0240",
+          "lastSyncedAt": "2026-12-01T14:50:51.046Z"
         }
       ]
     },
