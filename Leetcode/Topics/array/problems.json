@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:58:07.258Z",
+  "updatedAt": "2026-12-01T14:58:18.261Z",
   "problems": [
     {
       "frontendId": "35",
@@ -244,6 +244,26 @@
           "path": "Leetcode/0108-convert-sorted-array-to-binary-search-tree/0108-convert-sorted-array-to-binary-search-tree.java",
           "sha": "21bc4c9671ea261da7ef1a6eb2ede94780a37bd7",
           "lastSyncedAt": "2026-12-01T14:45:06.957Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "128",
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
+      "problemName": "0128-longest-consecutive-sequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-consecutive-sequence/",
+      "folderPath": "Leetcode/0128-longest-consecutive-sequence/",
+      "readmePath": "Leetcode/0128-longest-consecutive-sequence/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0128-longest-consecutive-sequence.py",
+          "path": "Leetcode/0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.py",
+          "sha": "0eb88f955ed23cdf1ee117b99f82d8794a597a08",
+          "lastSyncedAt": "2026-12-01T14:58:18.261Z"
         }
       ]
     },
