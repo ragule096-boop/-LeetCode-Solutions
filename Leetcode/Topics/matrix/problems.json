@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-01T14:40:31.643Z",
+  "updatedAt": "2026-12-01T14:40:44.739Z",
   "problems": [
+    {
+      "frontendId": "36",
+      "title": "Valid Sudoku",
+      "slug": "valid-sudoku",
+      "problemName": "0036-valid-sudoku",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-sudoku/",
+      "folderPath": "Leetcode/0036-valid-sudoku/",
+      "readmePath": "Leetcode/0036-valid-sudoku/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0036-valid-sudoku.java",
+          "path": "Leetcode/0036-valid-sudoku/0036-valid-sudoku.java",
+          "sha": "adcea24b0334fbf3d9f5d3ed07d89f11df620206",
+          "lastSyncedAt": "2026-12-01T14:40:44.739Z"
+        }
+      ]
+    },
     {
       "frontendId": "200",
       "title": "Number of Islands",
