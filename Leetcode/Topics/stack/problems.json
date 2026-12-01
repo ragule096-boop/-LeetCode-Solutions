@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T14:42:55.728Z",
+  "updatedAt": "2026-12-01T14:44:38.707Z",
   "problems": [
     {
       "frontendId": "114",
@@ -84,6 +84,26 @@
           "path": "Leetcode/0234-palindrome-linked-list/0234-palindrome-linked-list.java",
           "sha": "56ac555d2c3474f456d3f1c1a7b6887b4a2ec85e",
           "lastSyncedAt": "2026-12-01T14:39:45.779Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "589",
+      "title": "N-ary Tree Preorder Traversal",
+      "slug": "n-ary-tree-preorder-traversal",
+      "problemName": "0589-n-ary-tree-preorder-traversal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/n-ary-tree-preorder-traversal/",
+      "folderPath": "Leetcode/0589-n-ary-tree-preorder-traversal/",
+      "readmePath": "Leetcode/0589-n-ary-tree-preorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0589-n-ary-tree-preorder-traversal.java",
+          "path": "Leetcode/0589-n-ary-tree-preorder-traversal/0589-n-ary-tree-preorder-traversal.java",
+          "sha": "6a093c264711f2ddf3126ae659cd9b6d08ed99fb",
+          "lastSyncedAt": "2026-12-01T14:44:38.707Z"
         }
       ]
     },
