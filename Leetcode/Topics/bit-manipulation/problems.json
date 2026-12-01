@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T15:12:41.378Z",
+  "updatedAt": "2026-12-01T15:12:49.475Z",
   "problems": [
+    {
+      "frontendId": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "problemName": "0136-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+      "folderPath": "Leetcode/0136-single-number/",
+      "readmePath": "Leetcode/0136-single-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0136-single-number.py",
+          "path": "Leetcode/0136-single-number/0136-single-number.py",
+          "sha": "a7352aad20ccfa72da544c8f82400bdc2419d267",
+          "lastSyncedAt": "2026-12-01T15:12:49.475Z"
+        }
+      ]
+    },
     {
       "frontendId": "137",
       "title": "Single Number II",
