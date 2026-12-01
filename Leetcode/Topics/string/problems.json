@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T14:37:38.500Z",
+  "updatedAt": "2026-12-01T14:38:17.394Z",
   "problems": [
     {
       "frontendId": "22",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0022-generate-parentheses/0022-generate-parentheses.java",
           "sha": "328a14e1f7bc112591317c659d17e3c31a4c2191",
           "lastSyncedAt": "2026-12-01T14:32:06.691Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "127",
+      "title": "Word Ladder",
+      "slug": "word-ladder",
+      "problemName": "0127-word-ladder",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/word-ladder/",
+      "folderPath": "Leetcode/0127-word-ladder/",
+      "readmePath": "Leetcode/0127-word-ladder/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0127-word-ladder.java",
+          "path": "Leetcode/0127-word-ladder/0127-word-ladder.java",
+          "sha": "9b21d5ac27b7d1893b94866caac7e084c6d28663",
+          "lastSyncedAt": "2026-12-01T14:38:17.394Z"
         }
       ]
     },
