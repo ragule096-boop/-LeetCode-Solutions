@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T14:34:48.298Z",
+  "updatedAt": "2026-12-01T14:36:59.489Z",
   "problems": [
     {
       "frontendId": "22",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0721-accounts-merge/0721-accounts-merge.java",
           "sha": "0f9d2e117b9530d7301f5fdd57091cbb3958a2db",
           "lastSyncedAt": "2026-12-01T14:34:14.655Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "981",
+      "title": "Time Based Key-Value Store",
+      "slug": "time-based-key-value-store",
+      "problemName": "0981-time-based-key-value-store",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/time-based-key-value-store/",
+      "folderPath": "Leetcode/0981-time-based-key-value-store/",
+      "readmePath": "Leetcode/0981-time-based-key-value-store/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0981-time-based-key-value-store.java",
+          "path": "Leetcode/0981-time-based-key-value-store/0981-time-based-key-value-store.java",
+          "sha": "bba3d1bb83da1c92c2769b46ac96529346592561",
+          "lastSyncedAt": "2026-12-01T14:36:59.489Z"
         }
       ]
     },
