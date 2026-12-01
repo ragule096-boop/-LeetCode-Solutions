@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "doubly-linked-list",
+    "name": "Doubly-Linked List",
+    "tagId": "61058"
+  },
+  "updatedAt": "2026-12-01T14:48:48.044Z",
+  "problems": [
+    {
+      "frontendId": "1472",
+      "title": "Design Browser History",
+      "slug": "design-browser-history",
+      "problemName": "1472-design-browser-history",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-browser-history/",
+      "folderPath": "Leetcode/1472-design-browser-history/",
+      "readmePath": "Leetcode/1472-design-browser-history/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1472-design-browser-history.java",
+          "path": "Leetcode/1472-design-browser-history/1472-design-browser-history.java",
+          "sha": "835814fc60bbd07355082ef48cdb8998300cda8d",
+          "lastSyncedAt": "2026-12-01T14:48:48.044Z"
+        }
+      ]
+    }
+  ]
+}
