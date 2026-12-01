@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T15:31:08.073Z",
+  "updatedAt": "2026-12-01T15:32:31.175Z",
   "problems": [
     {
       "frontendId": "2",
@@ -243,7 +243,7 @@
           "filename": "0138-copy-list-with-random-pointer.java",
           "path": "Leetcode/0138-copy-list-with-random-pointer/0138-copy-list-with-random-pointer.java",
           "sha": "353fe0fb845ec5d8a540fc8eeacff55290e4a67c",
-          "lastSyncedAt": "2026-12-01T14:47:22.804Z"
+          "lastSyncedAt": "2026-12-01T15:32:31.175Z"
         }
       ]
     },
