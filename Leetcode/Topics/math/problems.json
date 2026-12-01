@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T14:32:53.203Z",
+  "updatedAt": "2026-12-01T14:37:38.500Z",
   "problems": [
     {
       "frontendId": "668",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0668-kth-smallest-number-in-multiplication-table/0668-kth-smallest-number-in-multiplication-table.java",
           "sha": "d887cace363a1b3206781a64ad90b04789d332dc",
           "lastSyncedAt": "2026-12-01T14:32:53.203Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3335",
+      "title": "Total Characters in String After Transformations I",
+      "slug": "total-characters-in-string-after-transformations-i",
+      "problemName": "3335-total-characters-in-string-after-transformations-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/total-characters-in-string-after-transformations-i/",
+      "folderPath": "Leetcode/3335-total-characters-in-string-after-transformations-i/",
+      "readmePath": "Leetcode/3335-total-characters-in-string-after-transformations-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3335-total-characters-in-string-after-transformations-i.java",
+          "path": "Leetcode/3335-total-characters-in-string-after-transformations-i/3335-total-characters-in-string-after-transformations-i.java",
+          "sha": "fbfcc1f3b7b5fc0301ae9218926cfa14ff88064c",
+          "lastSyncedAt": "2026-12-01T14:37:38.500Z"
         }
       ]
     }
