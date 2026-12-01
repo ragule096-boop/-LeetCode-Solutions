@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T15:09:05.044Z",
+  "updatedAt": "2026-12-01T15:11:38.675Z",
   "problems": [
     {
       "frontendId": "5",
@@ -224,6 +224,26 @@
           "path": "Leetcode/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.py",
           "sha": "2f11856e7bff11806ca72d0e12722d00cd849810",
           "lastSyncedAt": "2026-12-01T14:55:50.156Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "746",
+      "title": "Min Cost Climbing Stairs",
+      "slug": "min-cost-climbing-stairs",
+      "problemName": "0746-min-cost-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+      "folderPath": "Leetcode/0746-min-cost-climbing-stairs/",
+      "readmePath": "Leetcode/0746-min-cost-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0746-min-cost-climbing-stairs.py",
+          "path": "Leetcode/0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.py",
+          "sha": "457e455253e1127a6efae818a0e4e06867ab7020",
+          "lastSyncedAt": "2026-12-01T15:11:38.675Z"
         }
       ]
     },
