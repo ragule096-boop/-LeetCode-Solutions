@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T15:34:36.937Z",
+  "updatedAt": "2026-12-01T15:34:40.148Z",
   "problems": [
     {
       "frontendId": "175",
@@ -103,7 +103,7 @@
           "filename": "0183-customers-who-never-order.sql",
           "path": "Leetcode/0183-customers-who-never-order/0183-customers-who-never-order.sql",
           "sha": "0e50572447830dfd4b586d83c0191a00f16281ff",
-          "lastSyncedAt": "2026-12-01T14:50:29.457Z"
+          "lastSyncedAt": "2026-12-01T15:34:40.148Z"
         }
       ]
     },
