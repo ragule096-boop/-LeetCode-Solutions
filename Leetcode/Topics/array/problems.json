@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T15:14:16.027Z",
+  "updatedAt": "2026-12-01T15:14:49.626Z",
   "problems": [
     {
       "frontendId": "1",
@@ -784,6 +784,26 @@
           "path": "Leetcode/0238-product-of-array-except-self/0238-product-of-array-except-self.py",
           "sha": "2093b262acc06856661d51e5df7ad523880dc35c",
           "lastSyncedAt": "2026-12-01T15:13:56.001Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "260",
+      "title": "Single Number III",
+      "slug": "single-number-iii",
+      "problemName": "0260-single-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number-iii/",
+      "folderPath": "Leetcode/0260-single-number-iii/",
+      "readmePath": "Leetcode/0260-single-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0260-single-number-iii.py",
+          "path": "Leetcode/0260-single-number-iii/0260-single-number-iii.py",
+          "sha": "148c3925cc4a3948f3956af76842c9ccda5725f5",
+          "lastSyncedAt": "2026-12-01T15:14:49.626Z"
         }
       ]
     },
