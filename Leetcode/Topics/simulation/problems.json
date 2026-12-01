@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-01T14:53:11.788Z",
+  "updatedAt": "2026-12-01T14:57:30.870Z",
   "problems": [
+    {
+      "frontendId": "54",
+      "title": "Spiral Matrix",
+      "slug": "spiral-matrix",
+      "problemName": "0054-spiral-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix/",
+      "folderPath": "Leetcode/0054-spiral-matrix/",
+      "readmePath": "Leetcode/0054-spiral-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0054-spiral-matrix.py",
+          "path": "Leetcode/0054-spiral-matrix/0054-spiral-matrix.py",
+          "sha": "e76b513f332482559fcf8038120f74430f7ac468",
+          "lastSyncedAt": "2026-12-01T14:57:30.870Z"
+        }
+      ]
+    },
     {
       "frontendId": "412",
       "title": "Fizz Buzz",
