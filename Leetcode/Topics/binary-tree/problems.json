@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-01T14:45:06.957Z",
+  "updatedAt": "2026-12-01T14:47:06.442Z",
   "problems": [
     {
       "frontendId": "98",
@@ -124,6 +124,26 @@
           "path": "Leetcode/0116-populating-next-right-pointers-in-each-node/0116-populating-next-right-pointers-in-each-node.java",
           "sha": "7d180620d8212b71830cd352e2a3ae4096a87177",
           "lastSyncedAt": "2026-12-01T14:41:01.299Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "124",
+      "title": "Binary Tree Maximum Path Sum",
+      "slug": "binary-tree-maximum-path-sum",
+      "problemName": "0124-binary-tree-maximum-path-sum",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+      "folderPath": "Leetcode/0124-binary-tree-maximum-path-sum/",
+      "readmePath": "Leetcode/0124-binary-tree-maximum-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0124-binary-tree-maximum-path-sum.java",
+          "path": "Leetcode/0124-binary-tree-maximum-path-sum/0124-binary-tree-maximum-path-sum.java",
+          "sha": "7f735c33c7e2aa088f34684e74e4ab061b730bc2",
+          "lastSyncedAt": "2026-12-01T14:47:06.442Z"
         }
       ]
     },
