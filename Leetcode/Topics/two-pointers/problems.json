@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T14:48:10.383Z",
+  "updatedAt": "2026-12-01T14:51:27.457Z",
   "problems": [
     {
       "frontendId": "19",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0086-partition-list/0086-partition-list.java",
           "sha": "8345c5d30362416ef95c8fbd149d846a97b53e22",
           "lastSyncedAt": "2026-12-01T14:45:33.752Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "143",
+      "title": "Reorder List",
+      "slug": "reorder-list",
+      "problemName": "0143-reorder-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reorder-list/",
+      "folderPath": "Leetcode/0143-reorder-list/",
+      "readmePath": "Leetcode/0143-reorder-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0143-reorder-list.java",
+          "path": "Leetcode/0143-reorder-list/0143-reorder-list.java",
+          "sha": "72683333f00d009f935d728be092480f74ca2c9f",
+          "lastSyncedAt": "2026-12-01T14:51:27.457Z"
         }
       ]
     },
