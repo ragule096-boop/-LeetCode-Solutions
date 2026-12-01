@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T14:48:10.383Z",
+  "updatedAt": "2026-12-01T14:48:36.905Z",
   "problems": [
     {
       "frontendId": "19",
@@ -224,6 +224,26 @@
           "path": "Leetcode/0237-delete-node-in-a-linked-list/0237-delete-node-in-a-linked-list.java",
           "sha": "f5072fabb72ecbe155b2edf127bd418f350279dc",
           "lastSyncedAt": "2026-12-01T14:36:39.044Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "707",
+      "title": "Design Linked List",
+      "slug": "design-linked-list",
+      "problemName": "0707-design-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-linked-list/",
+      "folderPath": "Leetcode/0707-design-linked-list/",
+      "readmePath": "Leetcode/0707-design-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0707-design-linked-list.java",
+          "path": "Leetcode/0707-design-linked-list/0707-design-linked-list.java",
+          "sha": "b16a7b0030b857fbc94878ac1d0f347684b5ec43",
+          "lastSyncedAt": "2026-12-01T14:48:36.905Z"
         }
       ]
     },
