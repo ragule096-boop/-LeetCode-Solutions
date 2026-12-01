@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:54:32.878Z",
+  "updatedAt": "2026-12-01T14:55:16.027Z",
   "problems": [
     {
       "frontendId": "35",
@@ -364,6 +364,26 @@
           "path": "Leetcode/0827-making-a-large-island/0827-making-a-large-island.java",
           "sha": "f693721a73ed5213c6e75b012694e8c36969a0b6",
           "lastSyncedAt": "2026-12-01T14:35:21.048Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "905",
+      "title": "Sort Array By Parity",
+      "slug": "sort-array-by-parity",
+      "problemName": "0905-sort-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity/",
+      "folderPath": "Leetcode/0905-sort-array-by-parity/",
+      "readmePath": "Leetcode/0905-sort-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0905-sort-array-by-parity.py",
+          "path": "Leetcode/0905-sort-array-by-parity/0905-sort-array-by-parity.py",
+          "sha": "945553a568b483486f412b387d974ec975d22ef8",
+          "lastSyncedAt": "2026-12-01T14:55:16.027Z"
         }
       ]
     },
