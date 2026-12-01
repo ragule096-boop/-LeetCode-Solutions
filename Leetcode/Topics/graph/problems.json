@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-01T14:38:33.958Z",
+  "updatedAt": "2026-12-01T14:47:30.722Z",
   "problems": [
     {
       "frontendId": "207",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0684-redundant-connection/0684-redundant-connection.java",
           "sha": "cbc203c78ba20e89c0af2661cb09871d76be173c",
           "lastSyncedAt": "2026-12-01T14:33:51.183Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "743",
+      "title": "Network Delay Time",
+      "slug": "network-delay-time",
+      "problemName": "0743-network-delay-time",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/network-delay-time/",
+      "folderPath": "Leetcode/0743-network-delay-time/",
+      "readmePath": "Leetcode/0743-network-delay-time/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0743-network-delay-time.java",
+          "path": "Leetcode/0743-network-delay-time/0743-network-delay-time.java",
+          "sha": "4478642c71b4e8b3de3a1e0f67176af04c2382a7",
+          "lastSyncedAt": "2026-12-01T14:47:30.722Z"
         }
       ]
     },
