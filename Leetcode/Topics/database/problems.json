@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T14:49:30.910Z",
+  "updatedAt": "2026-12-01T14:49:36.811Z",
   "problems": [
     {
       "frontendId": "570",
@@ -84,6 +84,26 @@
           "path": "Leetcode/1075-project-employees-i/1075-project-employees-i.sql",
           "sha": "e30b0df47de385db5faeef2c45a1a5555280d713",
           "lastSyncedAt": "2026-12-01T14:49:10.543Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1581",
+      "title": "Customer Who Visited but Did Not Make Any Transactions",
+      "slug": "customer-who-visited-but-did-not-make-any-transactions",
+      "problemName": "1581-customer-who-visited-but-did-not-make-any-transactions",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/",
+      "folderPath": "Leetcode/1581-customer-who-visited-but-did-not-make-any-transactions/",
+      "readmePath": "Leetcode/1581-customer-who-visited-but-did-not-make-any-transactions/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "1581-customer-who-visited-but-did-not-make-any-transactions.sql",
+          "path": "Leetcode/1581-customer-who-visited-but-did-not-make-any-transactions/1581-customer-who-visited-but-did-not-make-any-transactions.sql",
+          "sha": "4d8d88b59b284ad0665c859f792cccf310563ed4",
+          "lastSyncedAt": "2026-12-01T14:49:36.811Z"
         }
       ]
     }
