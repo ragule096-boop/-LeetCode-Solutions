@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T14:59:34.669Z",
+  "updatedAt": "2026-12-01T15:09:53.327Z",
   "problems": [
     {
       "frontendId": "2",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0007-reverse-integer/0007-reverse-integer.py",
           "sha": "a6f31fbe31d73a127a00133d0a38161873f20749",
           "lastSyncedAt": "2026-12-01T14:56:35.988Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "12",
+      "title": "Integer to Roman",
+      "slug": "integer-to-roman",
+      "problemName": "0012-integer-to-roman",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-to-roman/",
+      "folderPath": "Leetcode/0012-integer-to-roman/",
+      "readmePath": "Leetcode/0012-integer-to-roman/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0012-integer-to-roman.py",
+          "path": "Leetcode/0012-integer-to-roman/0012-integer-to-roman.py",
+          "sha": "e063ac8d6d96232f8f678f3b199ce58c09101e49",
+          "lastSyncedAt": "2026-12-01T15:09:53.327Z"
         }
       ]
     },
