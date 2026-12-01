@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T15:21:08.587Z",
+  "updatedAt": "2026-12-01T15:21:18.607Z",
   "problems": [
     {
       "frontendId": "100",
@@ -383,7 +383,7 @@
           "filename": "0721-accounts-merge.java",
           "path": "Leetcode/0721-accounts-merge/0721-accounts-merge.java",
           "sha": "0f9d2e117b9530d7301f5fdd57091cbb3958a2db",
-          "lastSyncedAt": "2026-12-01T14:34:14.655Z"
+          "lastSyncedAt": "2026-12-01T15:21:18.607Z"
         }
       ]
     },
