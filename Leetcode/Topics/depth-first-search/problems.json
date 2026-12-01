@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T15:23:28.283Z",
+  "updatedAt": "2026-12-01T15:24:17.536Z",
   "problems": [
     {
       "frontendId": "79",
@@ -443,7 +443,7 @@
           "filename": "0653-two-sum-iv-input-is-a-bst.java",
           "path": "Leetcode/0653-two-sum-iv-input-is-a-bst/0653-two-sum-iv-input-is-a-bst.java",
           "sha": "c75b7af231d9e78a482da5370b53b0bf127388e0",
-          "lastSyncedAt": "2026-12-01T14:37:13.883Z"
+          "lastSyncedAt": "2026-12-01T15:24:17.536Z"
         }
       ]
     },
