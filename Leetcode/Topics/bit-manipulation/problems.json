@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T14:57:42.279Z",
+  "updatedAt": "2026-12-01T15:12:41.378Z",
   "problems": [
+    {
+      "frontendId": "137",
+      "title": "Single Number II",
+      "slug": "single-number-ii",
+      "problemName": "0137-single-number-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number-ii/",
+      "folderPath": "Leetcode/0137-single-number-ii/",
+      "readmePath": "Leetcode/0137-single-number-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0137-single-number-ii.py",
+          "path": "Leetcode/0137-single-number-ii/0137-single-number-ii.py",
+          "sha": "3dc8024055116f8e8b351e63d30bb076d53a0a81",
+          "lastSyncedAt": "2026-12-01T15:12:41.378Z"
+        }
+      ]
+    },
     {
       "frontendId": "190",
       "title": "Reverse Bits",
