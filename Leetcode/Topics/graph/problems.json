@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-01T14:50:51.046Z",
+  "updatedAt": "2026-12-01T15:20:42.616Z",
   "problems": [
     {
       "frontendId": "133",
@@ -123,7 +123,7 @@
           "filename": "0947-most-stones-removed-with-same-row-or-column.java",
           "path": "Leetcode/0947-most-stones-removed-with-same-row-or-column/0947-most-stones-removed-with-same-row-or-column.java",
           "sha": "655d63e19dac0f36aff01054313615dfc4f8e479",
-          "lastSyncedAt": "2026-12-01T14:33:28.979Z"
+          "lastSyncedAt": "2026-12-01T15:20:42.616Z"
         }
       ]
     },
