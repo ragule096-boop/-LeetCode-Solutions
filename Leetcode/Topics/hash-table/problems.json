@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T15:30:26.106Z",
+  "updatedAt": "2026-12-01T15:31:37.728Z",
   "problems": [
     {
       "frontendId": "1",
@@ -303,7 +303,7 @@
           "filename": "0208-implement-trie-prefix-tree.java",
           "path": "Leetcode/0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.java",
           "sha": "36ee36204ec8b52e503fb16da9cc889b1846955f",
-          "lastSyncedAt": "2026-12-01T14:46:20.360Z"
+          "lastSyncedAt": "2026-12-01T15:31:37.728Z"
         }
       ]
     },
