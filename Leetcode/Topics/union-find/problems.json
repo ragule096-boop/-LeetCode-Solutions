@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-01T14:33:03.018Z",
+  "updatedAt": "2026-12-01T14:33:28.979Z",
   "problems": [
     {
       "frontendId": "695",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0695-max-area-of-island/0695-max-area-of-island.java",
           "sha": "36977edf1d8fbdefd344119a3432b4e970ff7355",
           "lastSyncedAt": "2026-12-01T14:33:03.018Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "947",
+      "title": "Most Stones Removed with Same Row or Column",
+      "slug": "most-stones-removed-with-same-row-or-column",
+      "problemName": "0947-most-stones-removed-with-same-row-or-column",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/",
+      "folderPath": "Leetcode/0947-most-stones-removed-with-same-row-or-column/",
+      "readmePath": "Leetcode/0947-most-stones-removed-with-same-row-or-column/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0947-most-stones-removed-with-same-row-or-column.java",
+          "path": "Leetcode/0947-most-stones-removed-with-same-row-or-column/0947-most-stones-removed-with-same-row-or-column.java",
+          "sha": "655d63e19dac0f36aff01054313615dfc4f8e479",
+          "lastSyncedAt": "2026-12-01T14:33:28.979Z"
         }
       ]
     }
