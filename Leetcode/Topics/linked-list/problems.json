@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T14:56:43.072Z",
+  "updatedAt": "2026-12-01T14:57:21.465Z",
   "problems": [
     {
       "frontendId": "2",
@@ -344,6 +344,26 @@
           "path": "Leetcode/0707-design-linked-list/0707-design-linked-list.java",
           "sha": "b16a7b0030b857fbc94878ac1d0f347684b5ec43",
           "lastSyncedAt": "2026-12-01T14:48:36.905Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "876",
+      "title": "Middle of the Linked List",
+      "slug": "middle-of-the-linked-list",
+      "problemName": "0876-middle-of-the-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/middle-of-the-linked-list/",
+      "folderPath": "Leetcode/0876-middle-of-the-linked-list/",
+      "readmePath": "Leetcode/0876-middle-of-the-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0876-middle-of-the-linked-list.py",
+          "path": "Leetcode/0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.py",
+          "sha": "300edcc500ef0dc8a825cde77c5e0dfd4b7ce7c9",
+          "lastSyncedAt": "2026-12-01T14:57:21.465Z"
         }
       ]
     },
