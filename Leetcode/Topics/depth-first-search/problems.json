@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T15:29:32.636Z",
+  "updatedAt": "2026-12-01T15:29:43.271Z",
   "problems": [
     {
       "frontendId": "79",
@@ -403,7 +403,7 @@
           "filename": "0449-serialize-and-deserialize-bst.java",
           "path": "Leetcode/0449-serialize-and-deserialize-bst/0449-serialize-and-deserialize-bst.java",
           "sha": "cfb47cd75d4170a0aa15c35152459c319b5aaf38",
-          "lastSyncedAt": "2026-12-01T14:43:58.599Z"
+          "lastSyncedAt": "2026-12-01T15:29:43.271Z"
         }
       ]
     },
