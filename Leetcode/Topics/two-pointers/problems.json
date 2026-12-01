@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T15:27:44.768Z",
+  "updatedAt": "2026-12-01T15:31:02.663Z",
   "problems": [
     {
       "frontendId": "5",
@@ -203,7 +203,7 @@
           "filename": "0086-partition-list.java",
           "path": "Leetcode/0086-partition-list/0086-partition-list.java",
           "sha": "8345c5d30362416ef95c8fbd149d846a97b53e22",
-          "lastSyncedAt": "2026-12-01T14:45:33.752Z"
+          "lastSyncedAt": "2026-12-01T15:31:02.663Z"
         }
       ]
     },
