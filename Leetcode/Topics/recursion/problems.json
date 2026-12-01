@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-01T14:51:27.457Z",
+  "updatedAt": "2026-12-01T14:52:45.633Z",
   "problems": [
     {
       "frontendId": "24",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0143-reorder-list/0143-reorder-list.java",
           "sha": "72683333f00d009f935d728be092480f74ca2c9f",
           "lastSyncedAt": "2026-12-01T14:51:27.457Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "203",
+      "title": "Remove Linked List Elements",
+      "slug": "remove-linked-list-elements",
+      "problemName": "0203-remove-linked-list-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-linked-list-elements/",
+      "folderPath": "Leetcode/0203-remove-linked-list-elements/",
+      "readmePath": "Leetcode/0203-remove-linked-list-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0203-remove-linked-list-elements.java",
+          "path": "Leetcode/0203-remove-linked-list-elements/0203-remove-linked-list-elements.java",
+          "sha": "55df136b9c4401549c9944c1b51147a75c5d9400",
+          "lastSyncedAt": "2026-12-01T14:52:45.633Z"
         }
       ]
     },
