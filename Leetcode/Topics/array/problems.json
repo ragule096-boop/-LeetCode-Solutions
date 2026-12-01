@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:34:48.298Z",
+  "updatedAt": "2026-12-01T14:35:21.048Z",
   "problems": [
     {
       "frontendId": "399",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0721-accounts-merge/0721-accounts-merge.java",
           "sha": "0f9d2e117b9530d7301f5fdd57091cbb3958a2db",
           "lastSyncedAt": "2026-12-01T14:34:14.655Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "827",
+      "title": "Making A Large Island",
+      "slug": "making-a-large-island",
+      "problemName": "0827-making-a-large-island",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/making-a-large-island/",
+      "folderPath": "Leetcode/0827-making-a-large-island/",
+      "readmePath": "Leetcode/0827-making-a-large-island/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0827-making-a-large-island.java",
+          "path": "Leetcode/0827-making-a-large-island/0827-making-a-large-island.java",
+          "sha": "f693721a73ed5213c6e75b012694e8c36969a0b6",
+          "lastSyncedAt": "2026-12-01T14:35:21.048Z"
         }
       ]
     },
