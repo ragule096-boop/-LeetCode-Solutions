@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T15:10:03.552Z",
+  "updatedAt": "2026-12-01T15:10:13.655Z",
   "problems": [
     {
       "frontendId": "5",
@@ -484,6 +484,26 @@
           "path": "Leetcode/1768-merge-strings-alternately/1768-merge-strings-alternately.py",
           "sha": "ece49e10b7e33f522d07caea7f7d5ae9e41c0d89",
           "lastSyncedAt": "2026-12-01T14:54:15.793Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2108",
+      "title": "Find First Palindromic String in the Array",
+      "slug": "find-first-palindromic-string-in-the-array",
+      "problemName": "2108-find-first-palindromic-string-in-the-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-first-palindromic-string-in-the-array/",
+      "folderPath": "Leetcode/2108-find-first-palindromic-string-in-the-array/",
+      "readmePath": "Leetcode/2108-find-first-palindromic-string-in-the-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2108-find-first-palindromic-string-in-the-array.py",
+          "path": "Leetcode/2108-find-first-palindromic-string-in-the-array/2108-find-first-palindromic-string-in-the-array.py",
+          "sha": "bbad9407f44b7ac3bdc30f81e863408bcd5c3da6",
+          "lastSyncedAt": "2026-12-01T15:10:13.655Z"
         }
       ]
     },
