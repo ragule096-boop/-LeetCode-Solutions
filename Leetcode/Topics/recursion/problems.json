@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-01T14:46:45.913Z",
+  "updatedAt": "2026-12-01T14:51:27.457Z",
   "problems": [
     {
       "frontendId": "24",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java",
           "sha": "cfe6edc689f4c72d03822eb292038fb4f7b8dcfa",
           "lastSyncedAt": "2026-12-01T14:45:22.872Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "143",
+      "title": "Reorder List",
+      "slug": "reorder-list",
+      "problemName": "0143-reorder-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reorder-list/",
+      "folderPath": "Leetcode/0143-reorder-list/",
+      "readmePath": "Leetcode/0143-reorder-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0143-reorder-list.java",
+          "path": "Leetcode/0143-reorder-list/0143-reorder-list.java",
+          "sha": "72683333f00d009f935d728be092480f74ca2c9f",
+          "lastSyncedAt": "2026-12-01T14:51:27.457Z"
         }
       ]
     },
