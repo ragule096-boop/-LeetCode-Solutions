@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T14:36:59.489Z",
+  "updatedAt": "2026-12-01T14:37:38.500Z",
   "problems": [
     {
       "frontendId": "22",
@@ -104,6 +104,26 @@
           "path": "Leetcode/1268-search-suggestions-system/1268-search-suggestions-system.java",
           "sha": "58065e630d03133e78c35a32db4847b1714b32e0",
           "lastSyncedAt": "2026-12-01T14:32:27.810Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3335",
+      "title": "Total Characters in String After Transformations I",
+      "slug": "total-characters-in-string-after-transformations-i",
+      "problemName": "3335-total-characters-in-string-after-transformations-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/total-characters-in-string-after-transformations-i/",
+      "folderPath": "Leetcode/3335-total-characters-in-string-after-transformations-i/",
+      "readmePath": "Leetcode/3335-total-characters-in-string-after-transformations-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3335-total-characters-in-string-after-transformations-i.java",
+          "path": "Leetcode/3335-total-characters-in-string-after-transformations-i/3335-total-characters-in-string-after-transformations-i.java",
+          "sha": "fbfcc1f3b7b5fc0301ae9218926cfa14ff88064c",
+          "lastSyncedAt": "2026-12-01T14:37:38.500Z"
         }
       ]
     }
