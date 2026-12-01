@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T14:55:39.466Z",
+  "updatedAt": "2026-12-01T14:56:22.450Z",
   "problems": [
     {
       "frontendId": "36",
@@ -304,6 +304,26 @@
           "path": "Leetcode/1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.java",
           "sha": "cacb8e9ff96efc32614e358ddeb51a4a42c41363",
           "lastSyncedAt": "2026-12-01T14:53:01.828Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1512",
+      "title": "Number of Good Pairs",
+      "slug": "number-of-good-pairs",
+      "problemName": "1512-number-of-good-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-good-pairs/",
+      "folderPath": "Leetcode/1512-number-of-good-pairs/",
+      "readmePath": "Leetcode/1512-number-of-good-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1512-number-of-good-pairs.py",
+          "path": "Leetcode/1512-number-of-good-pairs/1512-number-of-good-pairs.py",
+          "sha": "2683545d606b6dee4ec05c9d689c5c4f6d85fc64",
+          "lastSyncedAt": "2026-12-01T14:56:22.450Z"
         }
       ]
     },
