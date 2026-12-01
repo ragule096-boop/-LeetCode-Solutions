@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T15:15:06.957Z",
+  "updatedAt": "2026-12-01T15:15:17.916Z",
   "problems": [
     {
       "frontendId": "5",
@@ -264,6 +264,26 @@
           "path": "Leetcode/0148-sort-list/0148-sort-list.java",
           "sha": "4a94d1d02efa35fe4ffa8584b62159203db6eddf",
           "lastSyncedAt": "2026-12-01T14:48:10.383Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "167",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "problemName": "0167-two-sum-ii-input-array-is-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "folderPath": "Leetcode/0167-two-sum-ii-input-array-is-sorted/",
+      "readmePath": "Leetcode/0167-two-sum-ii-input-array-is-sorted/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.py",
+          "path": "Leetcode/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.py",
+          "sha": "d442ec2ce9d6e83eeae637e719cd886ff5726d22",
+          "lastSyncedAt": "2026-12-01T15:15:17.916Z"
         }
       ]
     },
