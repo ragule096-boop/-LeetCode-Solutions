@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T14:46:45.913Z",
+  "updatedAt": "2026-12-01T14:53:11.788Z",
   "problems": [
     {
       "frontendId": "22",
@@ -164,6 +164,26 @@
           "path": "Leetcode/0399-evaluate-division/0399-evaluate-division.java",
           "sha": "aebaea3a4582b42c45616abb225316cb87140d8a",
           "lastSyncedAt": "2026-12-01T14:34:48.298Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "Leetcode/0412-fizz-buzz/",
+      "readmePath": "Leetcode/0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0412-fizz-buzz.java",
+          "path": "Leetcode/0412-fizz-buzz/0412-fizz-buzz.java",
+          "sha": "c44c2ba94846d17f1833d6c51c0a220cc4a4666d",
+          "lastSyncedAt": "2026-12-01T14:53:11.788Z"
         }
       ]
     },
