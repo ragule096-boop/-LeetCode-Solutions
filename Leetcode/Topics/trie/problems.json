@@ -5,8 +5,28 @@
     "name": "Trie",
     "tagId": "27"
   },
-  "updatedAt": "2026-12-01T14:32:27.810Z",
+  "updatedAt": "2026-12-01T14:39:21.578Z",
   "problems": [
+    {
+      "frontendId": "386",
+      "title": "Lexicographical Numbers",
+      "slug": "lexicographical-numbers",
+      "problemName": "0386-lexicographical-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lexicographical-numbers/",
+      "folderPath": "Leetcode/0386-lexicographical-numbers/",
+      "readmePath": "Leetcode/0386-lexicographical-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0386-lexicographical-numbers.java",
+          "path": "Leetcode/0386-lexicographical-numbers/0386-lexicographical-numbers.java",
+          "sha": "fbf4754e5abf49e9aca481912f4cdcdbd561b73b",
+          "lastSyncedAt": "2026-12-01T14:39:21.578Z"
+        }
+      ]
+    },
     {
       "frontendId": "1268",
       "title": "Search Suggestions System",
