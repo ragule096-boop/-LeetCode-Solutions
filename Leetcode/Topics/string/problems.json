@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T14:32:06.691Z",
+  "updatedAt": "2026-12-01T14:32:27.810Z",
   "problems": [
     {
       "frontendId": "22",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0022-generate-parentheses/0022-generate-parentheses.java",
           "sha": "328a14e1f7bc112591317c659d17e3c31a4c2191",
           "lastSyncedAt": "2026-12-01T14:32:06.691Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1268",
+      "title": "Search Suggestions System",
+      "slug": "search-suggestions-system",
+      "problemName": "1268-search-suggestions-system",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-suggestions-system/",
+      "folderPath": "Leetcode/1268-search-suggestions-system/",
+      "readmePath": "Leetcode/1268-search-suggestions-system/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1268-search-suggestions-system.java",
+          "path": "Leetcode/1268-search-suggestions-system/1268-search-suggestions-system.java",
+          "sha": "58065e630d03133e78c35a32db4847b1714b32e0",
+          "lastSyncedAt": "2026-12-01T14:32:27.810Z"
         }
       ]
     }
