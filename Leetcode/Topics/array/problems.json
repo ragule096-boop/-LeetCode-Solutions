@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:55:16.027Z",
+  "updatedAt": "2026-12-01T14:55:28.529Z",
   "problems": [
     {
       "frontendId": "35",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0041-first-missing-positive/0041-first-missing-positive.py",
           "sha": "bdcc844e60e99932310fb38641e72292f2c03963",
           "lastSyncedAt": "2026-12-01T14:54:24.672Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "56",
+      "title": "Merge Intervals",
+      "slug": "merge-intervals",
+      "problemName": "0056-merge-intervals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-intervals/",
+      "folderPath": "Leetcode/0056-merge-intervals/",
+      "readmePath": "Leetcode/0056-merge-intervals/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0056-merge-intervals.py",
+          "path": "Leetcode/0056-merge-intervals/0056-merge-intervals.py",
+          "sha": "9d2adaa0842e88a8a6878c079b3f5ec1d0cc3eb5",
+          "lastSyncedAt": "2026-12-01T14:55:28.529Z"
         }
       ]
     },
