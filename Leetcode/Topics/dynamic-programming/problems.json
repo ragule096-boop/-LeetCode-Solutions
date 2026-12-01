@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-01T15:42:10.866Z",
+  "updatedAt": "2026-12-01T15:42:30.269Z",
   "problems": [
     {
       "frontendId": "5",
@@ -203,7 +203,7 @@
           "filename": "0121-best-time-to-buy-and-sell-stock.py",
           "path": "Leetcode/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.py",
           "sha": "24a6b0a36c7c9803ab6179f71edd71cc266cd4e9",
-          "lastSyncedAt": "2026-12-01T15:09:05.044Z"
+          "lastSyncedAt": "2026-12-01T15:42:30.269Z"
         }
       ]
     },
