@@ -5,8 +5,28 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T14:49:10.543Z",
+  "updatedAt": "2026-12-01T14:49:18.378Z",
   "problems": [
+    {
+      "frontendId": "620",
+      "title": "Not Boring Movies",
+      "slug": "not-boring-movies",
+      "problemName": "0620-not-boring-movies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/not-boring-movies/",
+      "folderPath": "Leetcode/0620-not-boring-movies/",
+      "readmePath": "Leetcode/0620-not-boring-movies/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0620-not-boring-movies.sql",
+          "path": "Leetcode/0620-not-boring-movies/0620-not-boring-movies.sql",
+          "sha": "f101543a2b661d010d2140999d86a9b2b2a33f0b",
+          "lastSyncedAt": "2026-12-01T14:49:18.378Z"
+        }
+      ]
+    },
     {
       "frontendId": "1075",
       "title": "Project Employees I",
