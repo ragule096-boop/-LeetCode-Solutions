@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T14:48:48.044Z",
+  "updatedAt": "2026-12-01T14:51:06.715Z",
   "problems": [
     {
       "frontendId": "19",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
           "sha": "027fc7d22eb62b3066ba426175b907f0aa7190f6",
           "lastSyncedAt": "2026-12-01T14:45:41.904Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "23",
+      "title": "Merge k Sorted Lists",
+      "slug": "merge-k-sorted-lists",
+      "problemName": "0023-merge-k-sorted-lists",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/",
+      "folderPath": "Leetcode/0023-merge-k-sorted-lists/",
+      "readmePath": "Leetcode/0023-merge-k-sorted-lists/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0023-merge-k-sorted-lists.java",
+          "path": "Leetcode/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
+          "sha": "d700a7199d5d26c9495e3634ce778afc1f581c91",
+          "lastSyncedAt": "2026-12-01T14:51:06.715Z"
         }
       ]
     },
