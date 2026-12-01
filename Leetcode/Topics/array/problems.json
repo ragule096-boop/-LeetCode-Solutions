@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T15:11:25.457Z",
+  "updatedAt": "2026-12-01T15:11:38.675Z",
   "problems": [
     {
       "frontendId": "14",
@@ -784,6 +784,26 @@
           "path": "Leetcode/0739-daily-temperatures/0739-daily-temperatures.py",
           "sha": "3e540f2e4c5a1d4eabc562e877c2de4f5f153c98",
           "lastSyncedAt": "2026-12-01T14:56:09.779Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "746",
+      "title": "Min Cost Climbing Stairs",
+      "slug": "min-cost-climbing-stairs",
+      "problemName": "0746-min-cost-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+      "folderPath": "Leetcode/0746-min-cost-climbing-stairs/",
+      "readmePath": "Leetcode/0746-min-cost-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0746-min-cost-climbing-stairs.py",
+          "path": "Leetcode/0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.py",
+          "sha": "457e455253e1127a6efae818a0e4e06867ab7020",
+          "lastSyncedAt": "2026-12-01T15:11:38.675Z"
         }
       ]
     },
