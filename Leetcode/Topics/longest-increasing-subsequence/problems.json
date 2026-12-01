@@ -5,7 +5,7 @@
     "name": "Longest Increasing Subsequence",
     "tagId": "122079"
   },
-  "updatedAt": "2026-12-01T14:55:50.156Z",
+  "updatedAt": "2026-12-01T15:38:39.108Z",
   "problems": [
     {
       "frontendId": "300",
@@ -23,7 +23,7 @@
           "filename": "0300-longest-increasing-subsequence.py",
           "path": "Leetcode/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.py",
           "sha": "2f11856e7bff11806ca72d0e12722d00cd849810",
-          "lastSyncedAt": "2026-12-01T14:55:50.156Z"
+          "lastSyncedAt": "2026-12-01T15:38:39.108Z"
         }
       ]
     }
