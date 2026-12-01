@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-01T15:40:08.336Z",
+  "updatedAt": "2026-12-01T15:45:26.818Z",
   "problems": [
     {
       "frontendId": "2",
@@ -43,7 +43,7 @@
           "filename": "0021-merge-two-sorted-lists.py",
           "path": "Leetcode/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py",
           "sha": "8bc3951d8e4953bffa038e8a796aa74ffe4450bf",
-          "lastSyncedAt": "2026-12-01T15:13:03.302Z"
+          "lastSyncedAt": "2026-12-01T15:45:26.818Z"
         }
       ]
     },
