@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T15:16:25.367Z",
+  "updatedAt": "2026-12-01T15:23:39.779Z",
   "problems": [
     {
       "frontendId": "136",
@@ -83,7 +83,7 @@
           "filename": "0191-number-of-1-bits.java",
           "path": "Leetcode/0191-number-of-1-bits/0191-number-of-1-bits.java",
           "sha": "c7a3bf77bc4b7731b6b0dc48c891821dbff863de",
-          "lastSyncedAt": "2026-12-01T14:36:14.151Z"
+          "lastSyncedAt": "2026-12-01T15:23:39.779Z"
         }
       ]
     },
