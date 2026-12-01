@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-01T14:45:49.589Z",
+  "updatedAt": "2026-12-01T14:46:07.914Z",
   "problems": [
     {
       "frontendId": "36",
@@ -144,6 +144,26 @@
           "path": "Leetcode/2133-check-if-every-row-and-column-contains-all-numbers/2133-check-if-every-row-and-column-contains-all-numbers.java",
           "sha": "e13691e859be98fb838c2f08ebfa6fd6630c708a",
           "lastSyncedAt": "2026-12-01T14:40:31.643Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3127",
+      "title": "Make a Square with the Same Color",
+      "slug": "make-a-square-with-the-same-color",
+      "problemName": "3127-make-a-square-with-the-same-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/make-a-square-with-the-same-color/",
+      "folderPath": "Leetcode/3127-make-a-square-with-the-same-color/",
+      "readmePath": "Leetcode/3127-make-a-square-with-the-same-color/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3127-make-a-square-with-the-same-color.java",
+          "path": "Leetcode/3127-make-a-square-with-the-same-color/3127-make-a-square-with-the-same-color.java",
+          "sha": "6a7d729d67e7a33ed30be1e2659b84e30c96dfd1",
+          "lastSyncedAt": "2026-12-01T14:46:07.914Z"
         }
       ]
     }
