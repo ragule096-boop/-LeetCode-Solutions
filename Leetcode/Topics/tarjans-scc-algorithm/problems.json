@@ -5,7 +5,7 @@
     "name": "Tarjan's SCC Algorithm",
     "tagId": "122089"
   },
-  "updatedAt": "2026-12-01T14:47:50.768Z",
+  "updatedAt": "2026-12-01T15:32:56.074Z",
   "problems": [
     {
       "frontendId": "2360",
@@ -23,7 +23,7 @@
           "filename": "2360-longest-cycle-in-a-graph.java",
           "path": "Leetcode/2360-longest-cycle-in-a-graph/2360-longest-cycle-in-a-graph.java",
           "sha": "a03040a7a256e47d381652d7f93aaf4fb5262069",
-          "lastSyncedAt": "2026-12-01T14:47:50.768Z"
+          "lastSyncedAt": "2026-12-01T15:32:56.074Z"
         }
       ]
     }
