@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T15:10:03.552Z",
+  "updatedAt": "2026-12-01T15:11:47.788Z",
   "problems": [
     {
       "frontendId": "2",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0069-sqrtx/0069-sqrtx.py",
           "sha": "88667210f190b72d6d09403feced4230ed8adad4",
           "lastSyncedAt": "2026-12-01T14:59:34.669Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "70",
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "problemName": "0070-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/",
+      "folderPath": "Leetcode/0070-climbing-stairs/",
+      "readmePath": "Leetcode/0070-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0070-climbing-stairs.py",
+          "path": "Leetcode/0070-climbing-stairs/0070-climbing-stairs.py",
+          "sha": "df3f36824ad9c2f18429ecdaa6922baa1c99c9cf",
+          "lastSyncedAt": "2026-12-01T15:11:47.788Z"
         }
       ]
     },
