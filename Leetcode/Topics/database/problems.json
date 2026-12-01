@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-01T14:50:23.679Z",
+  "updatedAt": "2026-12-01T14:50:29.457Z",
   "problems": [
     {
       "frontendId": "176",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0176-second-highest-salary/0176-second-highest-salary.sql",
           "sha": "a997ae007357505ee501b333a8e69b6ecfa867c1",
           "lastSyncedAt": "2026-12-01T14:50:23.679Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "183",
+      "title": "Customers Who Never Order",
+      "slug": "customers-who-never-order",
+      "problemName": "0183-customers-who-never-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/customers-who-never-order/",
+      "folderPath": "Leetcode/0183-customers-who-never-order/",
+      "readmePath": "Leetcode/0183-customers-who-never-order/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0183-customers-who-never-order.sql",
+          "path": "Leetcode/0183-customers-who-never-order/0183-customers-who-never-order.sql",
+          "sha": "0e50572447830dfd4b586d83c0191a00f16281ff",
+          "lastSyncedAt": "2026-12-01T14:50:29.457Z"
         }
       ]
     },
