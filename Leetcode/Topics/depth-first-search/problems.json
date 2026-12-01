@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T14:47:50.768Z",
+  "updatedAt": "2026-12-01T14:50:51.046Z",
   "problems": [
     {
       "frontendId": "79",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0129-sum-root-to-leaf-numbers/0129-sum-root-to-leaf-numbers.java",
           "sha": "c1c62c113f8a090e6f5583e7e67000b8468377a2",
           "lastSyncedAt": "2026-12-01T14:43:09.291Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "133",
+      "title": "Clone Graph",
+      "slug": "clone-graph",
+      "problemName": "0133-clone-graph",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/clone-graph/",
+      "folderPath": "Leetcode/0133-clone-graph/",
+      "readmePath": "Leetcode/0133-clone-graph/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0133-clone-graph.java",
+          "path": "Leetcode/0133-clone-graph/0133-clone-graph.java",
+          "sha": "546e15600001660b042577cf94227a4850fc0240",
+          "lastSyncedAt": "2026-12-01T14:50:51.046Z"
         }
       ]
     },
