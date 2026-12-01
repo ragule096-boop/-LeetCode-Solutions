@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T14:44:55.230Z",
+  "updatedAt": "2026-12-01T14:46:20.360Z",
   "problems": [
     {
       "frontendId": "36",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0127-word-ladder/0127-word-ladder.java",
           "sha": "9b21d5ac27b7d1893b94866caac7e084c6d28663",
           "lastSyncedAt": "2026-12-01T14:38:17.394Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "208",
+      "title": "Implement Trie (Prefix Tree)",
+      "slug": "implement-trie-prefix-tree",
+      "problemName": "0208-implement-trie-prefix-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+      "folderPath": "Leetcode/0208-implement-trie-prefix-tree/",
+      "readmePath": "Leetcode/0208-implement-trie-prefix-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0208-implement-trie-prefix-tree.java",
+          "path": "Leetcode/0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.java",
+          "sha": "36ee36204ec8b52e503fb16da9cc889b1846955f",
+          "lastSyncedAt": "2026-12-01T14:46:20.360Z"
         }
       ]
     },
