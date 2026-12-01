@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T15:35:45.260Z",
+  "updatedAt": "2026-12-01T15:40:08.336Z",
   "problems": [
     {
       "frontendId": "136",
@@ -103,7 +103,7 @@
           "filename": "0231-power-of-two.py",
           "path": "Leetcode/0231-power-of-two/0231-power-of-two.py",
           "sha": "855b94a751faa824447be1aec12d2fda551cb11b",
-          "lastSyncedAt": "2026-12-01T14:57:42.279Z"
+          "lastSyncedAt": "2026-12-01T15:40:08.336Z"
         }
       ]
     },
