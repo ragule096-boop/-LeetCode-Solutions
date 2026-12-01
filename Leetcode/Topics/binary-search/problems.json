@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T14:54:32.878Z",
+  "updatedAt": "2026-12-01T14:55:50.156Z",
   "problems": [
     {
       "frontendId": "35",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0035-search-insert-position/0035-search-insert-position.java",
           "sha": "7f5e25c2cbff7208f3d1d2cf42f978334b876db2",
           "lastSyncedAt": "2026-12-01T14:53:56.199Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "300",
+      "title": "Longest Increasing Subsequence",
+      "slug": "longest-increasing-subsequence",
+      "problemName": "0300-longest-increasing-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-increasing-subsequence/",
+      "folderPath": "Leetcode/0300-longest-increasing-subsequence/",
+      "readmePath": "Leetcode/0300-longest-increasing-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0300-longest-increasing-subsequence.py",
+          "path": "Leetcode/0300-longest-increasing-subsequence/0300-longest-increasing-subsequence.py",
+          "sha": "2f11856e7bff11806ca72d0e12722d00cd849810",
+          "lastSyncedAt": "2026-12-01T14:55:50.156Z"
         }
       ]
     },
