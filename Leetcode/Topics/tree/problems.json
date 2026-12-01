@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-01T15:36:01.018Z",
+  "updatedAt": "2026-12-01T15:36:55.109Z",
   "problems": [
     {
       "frontendId": "94",
@@ -143,7 +143,7 @@
           "filename": "0104-maximum-depth-of-binary-tree.java",
           "path": "Leetcode/0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.java",
           "sha": "306a5b6c5b5c224906c75b2722f8b2cef9aac0c8",
-          "lastSyncedAt": "2026-12-01T14:53:26.773Z"
+          "lastSyncedAt": "2026-12-01T15:36:55.109Z"
         }
       ]
     },
