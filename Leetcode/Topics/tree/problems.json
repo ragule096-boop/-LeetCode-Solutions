@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-01T15:24:49.277Z",
+  "updatedAt": "2026-12-01T15:25:51.731Z",
   "problems": [
     {
       "frontendId": "94",
@@ -483,7 +483,7 @@
           "filename": "2265-count-nodes-equal-to-average-of-subtree.java",
           "path": "Leetcode/2265-count-nodes-equal-to-average-of-subtree/2265-count-nodes-equal-to-average-of-subtree.java",
           "sha": "2578eb748967939caa53d0f78156e7f261a16fb4",
-          "lastSyncedAt": "2026-12-01T14:39:10.071Z"
+          "lastSyncedAt": "2026-12-01T15:25:51.731Z"
         }
       ]
     }
