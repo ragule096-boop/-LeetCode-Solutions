@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T14:43:58.599Z",
+  "updatedAt": "2026-12-01T14:46:20.360Z",
   "problems": [
     {
       "frontendId": "155",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0173-binary-search-tree-iterator/0173-binary-search-tree-iterator.java",
           "sha": "672a2e49e6241e341a195d737907375c5e80c84c",
           "lastSyncedAt": "2026-12-01T14:37:55.672Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "208",
+      "title": "Implement Trie (Prefix Tree)",
+      "slug": "implement-trie-prefix-tree",
+      "problemName": "0208-implement-trie-prefix-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+      "folderPath": "Leetcode/0208-implement-trie-prefix-tree/",
+      "readmePath": "Leetcode/0208-implement-trie-prefix-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0208-implement-trie-prefix-tree.java",
+          "path": "Leetcode/0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.java",
+          "sha": "36ee36204ec8b52e503fb16da9cc889b1846955f",
+          "lastSyncedAt": "2026-12-01T14:46:20.360Z"
         }
       ]
     },
