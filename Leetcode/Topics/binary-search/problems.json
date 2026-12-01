@@ -5,8 +5,28 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T14:36:59.489Z",
+  "updatedAt": "2026-12-01T14:53:56.199Z",
   "problems": [
+    {
+      "frontendId": "35",
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
+      "problemName": "0035-search-insert-position",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/search-insert-position/",
+      "folderPath": "Leetcode/0035-search-insert-position/",
+      "readmePath": "Leetcode/0035-search-insert-position/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0035-search-insert-position.java",
+          "path": "Leetcode/0035-search-insert-position/0035-search-insert-position.java",
+          "sha": "7f5e25c2cbff7208f3d1d2cf42f978334b876db2",
+          "lastSyncedAt": "2026-12-01T14:53:56.199Z"
+        }
+      ]
+    },
     {
       "frontendId": "668",
       "title": "Kth Smallest Number in Multiplication Table",
