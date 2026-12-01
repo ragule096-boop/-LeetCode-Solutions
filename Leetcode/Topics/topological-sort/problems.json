@@ -5,7 +5,7 @@
     "name": "Topological Sort",
     "tagId": "26"
   },
-  "updatedAt": "2026-12-01T14:38:33.958Z",
+  "updatedAt": "2026-12-01T14:47:50.768Z",
   "problems": [
     {
       "frontendId": "207",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0207-course-schedule/0207-course-schedule.java",
           "sha": "5e217ceaa6f6e942b8b1940c11deb0a47e14764b",
           "lastSyncedAt": "2026-12-01T14:38:33.958Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2360",
+      "title": "Longest Cycle in a Graph",
+      "slug": "longest-cycle-in-a-graph",
+      "problemName": "2360-longest-cycle-in-a-graph",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-cycle-in-a-graph/",
+      "folderPath": "Leetcode/2360-longest-cycle-in-a-graph/",
+      "readmePath": "Leetcode/2360-longest-cycle-in-a-graph/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2360-longest-cycle-in-a-graph.java",
+          "path": "Leetcode/2360-longest-cycle-in-a-graph/2360-longest-cycle-in-a-graph.java",
+          "sha": "a03040a7a256e47d381652d7f93aaf4fb5262069",
+          "lastSyncedAt": "2026-12-01T14:47:50.768Z"
         }
       ]
     }
