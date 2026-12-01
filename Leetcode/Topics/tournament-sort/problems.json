@@ -5,7 +5,7 @@
     "name": "Tournament Sort",
     "tagId": "122016"
   },
-  "updatedAt": "2026-12-01T14:51:06.715Z",
+  "updatedAt": "2026-12-01T15:35:08.004Z",
   "problems": [
     {
       "frontendId": "23",
@@ -23,7 +23,7 @@
           "filename": "0023-merge-k-sorted-lists.java",
           "path": "Leetcode/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
           "sha": "d700a7199d5d26c9495e3634ce778afc1f581c91",
-          "lastSyncedAt": "2026-12-01T14:51:06.715Z"
+          "lastSyncedAt": "2026-12-01T15:35:08.004Z"
         }
       ]
     }
