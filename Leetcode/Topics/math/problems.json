@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T14:46:36.312Z",
+  "updatedAt": "2026-12-01T14:46:45.913Z",
   "problems": [
+    {
+      "frontendId": "273",
+      "title": "Integer to English Words",
+      "slug": "integer-to-english-words",
+      "problemName": "0273-integer-to-english-words",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-to-english-words/",
+      "folderPath": "Leetcode/0273-integer-to-english-words/",
+      "readmePath": "Leetcode/0273-integer-to-english-words/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0273-integer-to-english-words.java",
+          "path": "Leetcode/0273-integer-to-english-words/0273-integer-to-english-words.java",
+          "sha": "a0db7f870a35a0d94ec27d62f76709d964ea87cf",
+          "lastSyncedAt": "2026-12-01T14:46:45.913Z"
+        }
+      ]
+    },
     {
       "frontendId": "668",
       "title": "Kth Smallest Number in Multiplication Table",
