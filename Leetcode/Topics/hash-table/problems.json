@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T15:27:09.629Z",
+  "updatedAt": "2026-12-01T15:30:26.106Z",
   "problems": [
     {
       "frontendId": "1",
@@ -623,7 +623,7 @@
           "filename": "2196-create-binary-tree-from-descriptions.java",
           "path": "Leetcode/2196-create-binary-tree-from-descriptions/2196-create-binary-tree-from-descriptions.java",
           "sha": "526226e8c3c6114aa91601f174f48a596c57e290",
-          "lastSyncedAt": "2026-12-01T14:44:55.230Z"
+          "lastSyncedAt": "2026-12-01T15:30:26.106Z"
         }
       ]
     },
