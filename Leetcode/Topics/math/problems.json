@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T15:24:35.892Z",
+  "updatedAt": "2026-12-01T15:25:44.689Z",
   "problems": [
     {
       "frontendId": "2",
@@ -423,7 +423,7 @@
           "filename": "3550-smallest-index-with-digit-sum-equal-to-index.java",
           "path": "Leetcode/3550-smallest-index-with-digit-sum-equal-to-index/3550-smallest-index-with-digit-sum-equal-to-index.java",
           "sha": "48d4c7939d1ae0b3dbbca653108165d75ffbe675",
-          "lastSyncedAt": "2026-12-01T14:39:01.762Z"
+          "lastSyncedAt": "2026-12-01T15:25:44.689Z"
         }
       ]
     },
