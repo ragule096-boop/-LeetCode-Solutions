@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:54:24.672Z",
+  "updatedAt": "2026-12-01T14:54:32.878Z",
   "problems": [
     {
       "frontendId": "35",
@@ -264,6 +264,26 @@
           "path": "Leetcode/0399-evaluate-division/0399-evaluate-division.java",
           "sha": "aebaea3a4582b42c45616abb225316cb87140d8a",
           "lastSyncedAt": "2026-12-01T14:34:48.298Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "540",
+      "title": "Single Element in a Sorted Array",
+      "slug": "single-element-in-a-sorted-array",
+      "problemName": "0540-single-element-in-a-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+      "folderPath": "Leetcode/0540-single-element-in-a-sorted-array/",
+      "readmePath": "Leetcode/0540-single-element-in-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0540-single-element-in-a-sorted-array.py",
+          "path": "Leetcode/0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.py",
+          "sha": "d3f912b1e3a4752dc21dad368f030ec7d57ef6ab",
+          "lastSyncedAt": "2026-12-01T14:54:32.878Z"
         }
       ]
     },
