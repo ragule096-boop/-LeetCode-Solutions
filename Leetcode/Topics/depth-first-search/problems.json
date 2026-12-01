@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T14:44:26.954Z",
+  "updatedAt": "2026-12-01T14:44:38.707Z",
   "problems": [
     {
       "frontendId": "98",
@@ -284,6 +284,26 @@
           "path": "Leetcode/0449-serialize-and-deserialize-bst/0449-serialize-and-deserialize-bst.java",
           "sha": "cfb47cd75d4170a0aa15c35152459c319b5aaf38",
           "lastSyncedAt": "2026-12-01T14:43:58.599Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "589",
+      "title": "N-ary Tree Preorder Traversal",
+      "slug": "n-ary-tree-preorder-traversal",
+      "problemName": "0589-n-ary-tree-preorder-traversal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/n-ary-tree-preorder-traversal/",
+      "folderPath": "Leetcode/0589-n-ary-tree-preorder-traversal/",
+      "readmePath": "Leetcode/0589-n-ary-tree-preorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0589-n-ary-tree-preorder-traversal.java",
+          "path": "Leetcode/0589-n-ary-tree-preorder-traversal/0589-n-ary-tree-preorder-traversal.java",
+          "sha": "6a093c264711f2ddf3126ae659cd9b6d08ed99fb",
+          "lastSyncedAt": "2026-12-01T14:44:38.707Z"
         }
       ]
     },
