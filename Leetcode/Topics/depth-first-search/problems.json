@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-01T15:30:03.832Z",
+  "updatedAt": "2026-12-01T15:30:12.970Z",
   "problems": [
     {
       "frontendId": "79",
@@ -423,7 +423,7 @@
           "filename": "0589-n-ary-tree-preorder-traversal.java",
           "path": "Leetcode/0589-n-ary-tree-preorder-traversal/0589-n-ary-tree-preorder-traversal.java",
           "sha": "6a093c264711f2ddf3126ae659cd9b6d08ed99fb",
-          "lastSyncedAt": "2026-12-01T14:44:38.707Z"
+          "lastSyncedAt": "2026-12-01T15:30:12.970Z"
         }
       ]
     },
