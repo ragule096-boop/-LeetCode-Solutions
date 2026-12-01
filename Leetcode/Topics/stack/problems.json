@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T14:53:43.917Z",
+  "updatedAt": "2026-12-01T14:56:09.779Z",
   "problems": [
     {
       "frontendId": "94",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0589-n-ary-tree-preorder-traversal/0589-n-ary-tree-preorder-traversal.java",
           "sha": "6a093c264711f2ddf3126ae659cd9b6d08ed99fb",
           "lastSyncedAt": "2026-12-01T14:44:38.707Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "739",
+      "title": "Daily Temperatures",
+      "slug": "daily-temperatures",
+      "problemName": "0739-daily-temperatures",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/daily-temperatures/",
+      "folderPath": "Leetcode/0739-daily-temperatures/",
+      "readmePath": "Leetcode/0739-daily-temperatures/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0739-daily-temperatures.py",
+          "path": "Leetcode/0739-daily-temperatures/0739-daily-temperatures.py",
+          "sha": "3e540f2e4c5a1d4eabc562e877c2de4f5f153c98",
+          "lastSyncedAt": "2026-12-01T14:56:09.779Z"
         }
       ]
     },
