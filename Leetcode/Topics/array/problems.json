@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T14:58:29.638Z",
+  "updatedAt": "2026-12-01T14:58:42.447Z",
   "problems": [
     {
       "frontendId": "35",
@@ -604,6 +604,26 @@
           "path": "Leetcode/1268-search-suggestions-system/1268-search-suggestions-system.java",
           "sha": "58065e630d03133e78c35a32db4847b1714b32e0",
           "lastSyncedAt": "2026-12-01T14:32:27.810Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1299",
+      "title": "Replace Elements with Greatest Element on Right Side",
+      "slug": "replace-elements-with-greatest-element-on-right-side",
+      "problemName": "1299-replace-elements-with-greatest-element-on-right-side",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/",
+      "folderPath": "Leetcode/1299-replace-elements-with-greatest-element-on-right-side/",
+      "readmePath": "Leetcode/1299-replace-elements-with-greatest-element-on-right-side/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1299-replace-elements-with-greatest-element-on-right-side.py",
+          "path": "Leetcode/1299-replace-elements-with-greatest-element-on-right-side/1299-replace-elements-with-greatest-element-on-right-side.py",
+          "sha": "6a571bccdfdde1e6d448f64394474faef477cbf9",
+          "lastSyncedAt": "2026-12-01T14:58:42.447Z"
         }
       ]
     },
