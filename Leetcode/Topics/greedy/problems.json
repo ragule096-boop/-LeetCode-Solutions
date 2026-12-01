@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-01T14:58:07.258Z",
+  "updatedAt": "2026-12-01T14:59:49.456Z",
   "problems": [
     {
       "frontendId": "55",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0055-jump-game/0055-jump-game.py",
           "sha": "ad52219d0190dc96fcb450b65c624b6b2204317a",
           "lastSyncedAt": "2026-12-01T14:58:07.258Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "134",
+      "title": "Gas Station",
+      "slug": "gas-station",
+      "problemName": "0134-gas-station",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/gas-station/",
+      "folderPath": "Leetcode/0134-gas-station/",
+      "readmePath": "Leetcode/0134-gas-station/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0134-gas-station.py",
+          "path": "Leetcode/0134-gas-station/0134-gas-station.py",
+          "sha": "c467e6f8e76562f8884f2448ae79bca6481c466b",
+          "lastSyncedAt": "2026-12-01T14:59:49.456Z"
         }
       ]
     },
