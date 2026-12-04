@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 182 | 78 | 93 | 11 |
+| 184 | 80 | 93 | 11 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 5 days | 117 |
+| 1 days | 5 days | 118 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-16 | 1 |
 | 2026-10-20 | 1 |
 | 2026-10-24 | 2 |
 | 2026-10-25 | 1 |
@@ -29,16 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-11-24 | 2 |
 | 2026-11-26 | 2 |
 | 2026-11-29 | 2 |
+| 2026-12-04 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 80 | 44% |
+| Array | 81 | 44% |
+| String | 34 | 18% |
 | Depth-First Search | 33 | 18% |
 | Hash Table | 33 | 18% |
-| String | 32 | 18% |
-| Two Pointers | 29 | 16% |
+| Two Pointers | 30 | 16% |
 | Breadth-First Search | 25 | 14% |
 | Tree | 24 | 13% |
 | Binary Tree | 23 | 13% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 80 |
+| [Array](Topics/array/) | 81 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Bidirectional Search](Topics/bidirectional-search/) | 1 |
@@ -107,12 +107,13 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 18 |
 | [Stack](Topics/stack/) | 13 |
-| [String](Topics/string/) | 32 |
+| [String](Topics/string/) | 34 |
+| [String Matching](Topics/string-matching/) | 1 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 2 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 24 |
 | [Trie](Topics/trie/) | 4 |
-| [Two Pointers](Topics/two-pointers/) | 29 |
+| [Two Pointers](Topics/two-pointers/) | 30 |
 | [Union-Find](Topics/union-find/) | 9 |
 <!---LeetHub Summary End-->
