@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T15:52:34.524Z",
+  "updatedAt": "2026-12-04T07:27:43.389Z",
   "problems": [
     {
       "frontendId": "3",
@@ -644,6 +644,26 @@
           "path": "Leetcode/3335-total-characters-in-string-after-transformations-i/3335-total-characters-in-string-after-transformations-i.java",
           "sha": "fbfcc1f3b7b5fc0301ae9218926cfa14ff88064c",
           "lastSyncedAt": "2026-12-01T15:24:35.892Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "Leetcode/3884-first-matching-character-from-both-ends/",
+      "readmePath": "Leetcode/3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3884-first-matching-character-from-both-ends.java",
+          "path": "Leetcode/3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.java",
+          "sha": "4361a3648190d091b8a156d10718f25faad9b03a",
+          "lastSyncedAt": "2026-12-04T07:27:43.389Z"
         }
       ]
     }
