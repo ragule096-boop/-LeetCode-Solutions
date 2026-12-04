@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T15:48:35.946Z",
+  "updatedAt": "2026-12-04T07:27:43.389Z",
   "problems": [
     {
       "frontendId": "5",
@@ -584,6 +584,26 @@
           "path": "Leetcode/2300-successful-pairs-of-spells-and-potions/2300-successful-pairs-of-spells-and-potions.java",
           "sha": "c5e22e445ef62ba710e472431542992e28a0e724",
           "lastSyncedAt": "2026-12-01T15:23:16.606Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "Leetcode/3884-first-matching-character-from-both-ends/",
+      "readmePath": "Leetcode/3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3884-first-matching-character-from-both-ends.java",
+          "path": "Leetcode/3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.java",
+          "sha": "4361a3648190d091b8a156d10718f25faad9b03a",
+          "lastSyncedAt": "2026-12-04T07:27:43.389Z"
         }
       ]
     }
