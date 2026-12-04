@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T15:48:35.946Z",
+  "updatedAt": "2026-12-04T07:57:19.126Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1484,6 +1484,26 @@
           "path": "Leetcode/2133-check-if-every-row-and-column-contains-all-numbers/2133-check-if-every-row-and-column-contains-all-numbers.java",
           "sha": "e13691e859be98fb838c2f08ebfa6fd6630c708a",
           "lastSyncedAt": "2026-12-01T15:27:00.561Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2185",
+      "title": "Counting Words With a Given Prefix",
+      "slug": "counting-words-with-a-given-prefix",
+      "problemName": "2185-counting-words-with-a-given-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/counting-words-with-a-given-prefix/",
+      "folderPath": "Leetcode/2185-counting-words-with-a-given-prefix/",
+      "readmePath": "Leetcode/2185-counting-words-with-a-given-prefix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2185-counting-words-with-a-given-prefix.java",
+          "path": "Leetcode/2185-counting-words-with-a-given-prefix/2185-counting-words-with-a-given-prefix.java",
+          "sha": "5d1d3d5725dc51e537c4161de6767b0da0907350",
+          "lastSyncedAt": "2026-12-04T07:57:19.126Z"
         }
       ]
     },
