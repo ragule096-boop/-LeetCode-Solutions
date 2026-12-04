@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T07:27:43.389Z",
+  "updatedAt": "2026-12-04T07:57:19.126Z",
   "problems": [
     {
       "frontendId": "3",
@@ -604,6 +604,26 @@
           "path": "Leetcode/2108-find-first-palindromic-string-in-the-array/2108-find-first-palindromic-string-in-the-array.py",
           "sha": "bbad9407f44b7ac3bdc30f81e863408bcd5c3da6",
           "lastSyncedAt": "2026-12-01T15:43:18.879Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2185",
+      "title": "Counting Words With a Given Prefix",
+      "slug": "counting-words-with-a-given-prefix",
+      "problemName": "2185-counting-words-with-a-given-prefix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/counting-words-with-a-given-prefix/",
+      "folderPath": "Leetcode/2185-counting-words-with-a-given-prefix/",
+      "readmePath": "Leetcode/2185-counting-words-with-a-given-prefix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2185-counting-words-with-a-given-prefix.java",
+          "path": "Leetcode/2185-counting-words-with-a-given-prefix/2185-counting-words-with-a-given-prefix.java",
+          "sha": "5d1d3d5725dc51e537c4161de6767b0da0907350",
+          "lastSyncedAt": "2026-12-04T07:57:19.126Z"
         }
       ]
     },
