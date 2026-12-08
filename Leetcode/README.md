@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 184 | 80 | 93 | 11 |
+| 185 | 80 | 94 | 11 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 5 days | 118 |
+| 1 days | 5 days | 119 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-20 | 1 |
 | 2026-10-24 | 2 |
 | 2026-10-25 | 1 |
 | 2026-11-01 | 2 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-11-26 | 2 |
 | 2026-11-29 | 2 |
 | 2026-12-04 | 2 |
+| 2026-12-08 | 1 |
 
 ## Top Tags
 
@@ -41,9 +41,9 @@ Contains topicwise list of solved problems.
 | Two Pointers | 30 | 16% |
 | Breadth-First Search | 25 | 14% |
 | Tree | 24 | 13% |
-| Binary Tree | 23 | 13% |
-| Linked List | 23 | 13% |
-| Math | 22 | 12% |
+| Binary Tree | 23 | 12% |
+| Linked List | 23 | 12% |
+| Math | 23 | 12% |
 
 ## Topics
 
@@ -58,7 +58,7 @@ Contains topicwise list of solved problems.
 | [Binary Search Tree](Topics/binary-search-tree/) | 7 |
 | [Binary Tree](Topics/binary-tree/) | 23 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 7 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 8 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 25 |
@@ -90,7 +90,7 @@ Contains topicwise list of solved problems.
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 22 |
+| [Math](Topics/math/) | 23 |
 | [Matrix](Topics/matrix/) | 13 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
