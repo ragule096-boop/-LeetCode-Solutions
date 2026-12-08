@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-01T15:36:55.109Z",
+  "updatedAt": "2026-12-08T14:17:16.460Z",
   "problems": [
     {
       "frontendId": "100",
@@ -224,6 +224,26 @@
           "path": "Leetcode/0207-course-schedule/0207-course-schedule.java",
           "sha": "5e217ceaa6f6e942b8b1940c11deb0a47e14764b",
           "lastSyncedAt": "2026-12-01T15:25:18.334Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "210",
+      "title": "Course Schedule II",
+      "slug": "course-schedule-ii",
+      "problemName": "0210-course-schedule-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/course-schedule-ii/",
+      "folderPath": "Leetcode/0210-course-schedule-ii/",
+      "readmePath": "Leetcode/0210-course-schedule-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0210-course-schedule-ii.java",
+          "path": "Leetcode/0210-course-schedule-ii/0210-course-schedule-ii.java",
+          "sha": "d01c61eda7baa6fc7d95efea7f80c5943975f0a4",
+          "lastSyncedAt": "2026-12-08T14:17:16.460Z"
         }
       ]
     },
