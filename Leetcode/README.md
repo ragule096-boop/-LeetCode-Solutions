@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 185 | 80 | 94 | 11 |
+| 187 | 80 | 96 | 11 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 5 days | 119 |
+| 2 days | 5 days | 120 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-24 | 2 |
 | 2026-10-25 | 1 |
 | 2026-11-01 | 2 |
 | 2026-11-03 | 1 |
@@ -28,18 +27,19 @@ Contains topicwise list of solved problems.
 | 2026-11-26 | 2 |
 | 2026-11-29 | 2 |
 | 2026-12-04 | 2 |
-| 2026-12-08 | 1 |
+| 2026-12-08 | 2 |
+| 2026-12-09 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 81 | 44% |
-| String | 34 | 18% |
-| Depth-First Search | 33 | 18% |
+| Array | 81 | 43% |
+| Depth-First Search | 35 | 19% |
+| String | 35 | 19% |
 | Hash Table | 33 | 18% |
 | Two Pointers | 30 | 16% |
-| Breadth-First Search | 25 | 14% |
+| Breadth-First Search | 26 | 14% |
 | Tree | 24 | 13% |
 | Binary Tree | 23 | 12% |
 | Linked List | 23 | 12% |
@@ -61,15 +61,15 @@ Contains topicwise list of solved problems.
 | [Bit Manipulation](Topics/bit-manipulation/) | 8 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 25 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 26 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Counting](Topics/counting/) | 5 |
 | [Data Stream](Topics/data-stream/) | 2 |
 | [Database](Topics/database/) | 17 |
-| [Depth-First Search](Topics/depth-first-search/) | 33 |
-| [Design](Topics/design/) | 10 |
+| [Depth-First Search](Topics/depth-first-search/) | 35 |
+| [Design](Topics/design/) | 11 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 1 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 9 |
@@ -79,7 +79,7 @@ Contains topicwise list of solved problems.
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd–Warshall Algorithm](Topics/floyd-warshall-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
-| [Graph Theory](Topics/graph/) | 8 |
+| [Graph Theory](Topics/graph/) | 9 |
 | [Greedy](Topics/greedy/) | 5 |
 | [Hash Table](Topics/hash-table/) | 33 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
@@ -107,13 +107,13 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 18 |
 | [Stack](Topics/stack/) | 13 |
-| [String](Topics/string/) | 34 |
+| [String](Topics/string/) | 35 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
-| [Topological Sort](Topics/topological-sort/) | 2 |
+| [Topological Sort](Topics/topological-sort/) | 3 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 24 |
-| [Trie](Topics/trie/) | 4 |
+| [Trie](Topics/trie/) | 5 |
 | [Two Pointers](Topics/two-pointers/) | 30 |
 | [Union-Find](Topics/union-find/) | 9 |
 <!---LeetHub Summary End-->
