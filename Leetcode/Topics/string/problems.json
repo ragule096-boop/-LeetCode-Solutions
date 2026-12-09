@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-09T09:05:21.137Z",
+  "updatedAt": "2026-12-09T13:49:23.034Z",
   "problems": [
     {
       "frontendId": "3",
@@ -664,6 +664,26 @@
           "path": "Leetcode/2904-shortest-and-lexicographically-smallest-beautiful-string/2904-shortest-and-lexicographically-smallest-beautiful-string.java",
           "sha": "b1d76063cab21ef15163f58e9ac4376807badc3f",
           "lastSyncedAt": "2026-12-01T15:26:53.336Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3043",
+      "title": "Find the Length of the Longest Common Prefix",
+      "slug": "find-the-length-of-the-longest-common-prefix",
+      "problemName": "3043-find-the-length-of-the-longest-common-prefix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/",
+      "folderPath": "Leetcode/3043-find-the-length-of-the-longest-common-prefix/",
+      "readmePath": "Leetcode/3043-find-the-length-of-the-longest-common-prefix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3043-find-the-length-of-the-longest-common-prefix.java",
+          "path": "Leetcode/3043-find-the-length-of-the-longest-common-prefix/3043-find-the-length-of-the-longest-common-prefix.java",
+          "sha": "e4fe7531e55b96798111a91f7ed80b2a9730747e",
+          "lastSyncedAt": "2026-12-09T13:49:23.034Z"
         }
       ]
     },
