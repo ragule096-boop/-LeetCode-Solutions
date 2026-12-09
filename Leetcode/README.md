@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 187 | 80 | 96 | 11 |
+| 188 | 80 | 97 | 11 |
 
 ## Activity
 
@@ -28,16 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-11-29 | 2 |
 | 2026-12-04 | 2 |
 | 2026-12-08 | 2 |
-| 2026-12-09 | 1 |
+| 2026-12-09 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 81 | 43% |
+| Array | 82 | 44% |
+| String | 36 | 19% |
 | Depth-First Search | 35 | 19% |
-| String | 35 | 19% |
-| Hash Table | 33 | 18% |
+| Hash Table | 34 | 18% |
 | Two Pointers | 30 | 16% |
 | Breadth-First Search | 26 | 14% |
 | Tree | 24 | 13% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 81 |
+| [Array](Topics/array/) | 82 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Bidirectional Search](Topics/bidirectional-search/) | 1 |
@@ -81,7 +81,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Graph Theory](Topics/graph/) | 9 |
 | [Greedy](Topics/greedy/) | 5 |
-| [Hash Table](Topics/hash-table/) | 33 |
+| [Hash Table](Topics/hash-table/) | 34 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Iterator](Topics/iterator/) | 1 |
 | [Kosaraju's Algorithm](Topics/kosarajus-algorithm/) | 1 |
@@ -107,13 +107,13 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 18 |
 | [Stack](Topics/stack/) | 13 |
-| [String](Topics/string/) | 35 |
+| [String](Topics/string/) | 36 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 3 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 24 |
-| [Trie](Topics/trie/) | 5 |
+| [Trie](Topics/trie/) | 6 |
 | [Two Pointers](Topics/two-pointers/) | 30 |
 | [Union-Find](Topics/union-find/) | 9 |
 <!---LeetHub Summary End-->
