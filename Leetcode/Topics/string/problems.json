@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T07:57:19.126Z",
+  "updatedAt": "2026-12-09T09:05:21.137Z",
   "problems": [
     {
       "frontendId": "3",
@@ -284,6 +284,26 @@
           "path": "Leetcode/0208-implement-trie-prefix-tree/0208-implement-trie-prefix-tree.java",
           "sha": "36ee36204ec8b52e503fb16da9cc889b1846955f",
           "lastSyncedAt": "2026-12-01T15:31:37.728Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "211",
+      "title": "Design Add and Search Words Data Structure",
+      "slug": "design-add-and-search-words-data-structure",
+      "problemName": "0211-design-add-and-search-words-data-structure",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+      "folderPath": "Leetcode/0211-design-add-and-search-words-data-structure/",
+      "readmePath": "Leetcode/0211-design-add-and-search-words-data-structure/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0211-design-add-and-search-words-data-structure.java",
+          "path": "Leetcode/0211-design-add-and-search-words-data-structure/0211-design-add-and-search-words-data-structure.java",
+          "sha": "6b02426556b8501560905a297db61d6de1702d43",
+          "lastSyncedAt": "2026-12-09T09:05:21.137Z"
         }
       ]
     },
