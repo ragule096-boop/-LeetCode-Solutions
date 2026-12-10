@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 189 | 80 | 98 | 11 |
+| 190 | 80 | 99 | 11 |
 
 ## Activity
 
@@ -28,16 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-04 | 2 |
 | 2026-12-08 | 2 |
 | 2026-12-09 | 2 |
-| 2026-12-10 | 1 |
+| 2026-12-10 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 82 | 43% |
-| String | 37 | 20% |
-| Depth-First Search | 35 | 19% |
-| Hash Table | 34 | 18% |
+| Array | 83 | 44% |
+| String | 37 | 19% |
+| Depth-First Search | 35 | 18% |
+| Hash Table | 35 | 18% |
 | Two Pointers | 30 | 16% |
 | Breadth-First Search | 26 | 14% |
 | Tree | 24 | 13% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 82 |
+| [Array](Topics/array/) | 83 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Bidirectional Search](Topics/bidirectional-search/) | 1 |
@@ -81,7 +81,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Graph Theory](Topics/graph/) | 9 |
 | [Greedy](Topics/greedy/) | 5 |
-| [Hash Table](Topics/hash-table/) | 34 |
+| [Hash Table](Topics/hash-table/) | 35 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Iterator](Topics/iterator/) | 1 |
 | [Kosaraju's Algorithm](Topics/kosarajus-algorithm/) | 1 |
@@ -103,7 +103,7 @@ Contains topicwise list of solved problems.
 | [Randomized](Topics/randomized/) | 1 |
 | [Recursion](Topics/recursion/) | 10 |
 | [Shortest Path](Topics/shortest-path/) | 2 |
-| [Simulation](Topics/simulation/) | 2 |
+| [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 18 |
 | [Stack](Topics/stack/) | 13 |
