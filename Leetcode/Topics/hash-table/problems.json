@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T08:13:12.879Z",
+  "updatedAt": "2026-12-11T08:50:45.587Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "Leetcode/0013-roman-to-integer/0013-roman-to-integer.py",
           "sha": "96db3561e152dd9553e97ef2aa809fdc16f42b4f",
           "lastSyncedAt": "2026-12-01T15:43:12.346Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "17",
+      "title": "Letter Combinations of a Phone Number",
+      "slug": "letter-combinations-of-a-phone-number",
+      "problemName": "0017-letter-combinations-of-a-phone-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+      "folderPath": "Leetcode/0017-letter-combinations-of-a-phone-number/",
+      "readmePath": "Leetcode/0017-letter-combinations-of-a-phone-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0017-letter-combinations-of-a-phone-number.java",
+          "path": "Leetcode/0017-letter-combinations-of-a-phone-number/0017-letter-combinations-of-a-phone-number.java",
+          "sha": "612b037b92030a44cdebb28ae932e461858b2518",
+          "lastSyncedAt": "2026-12-11T08:50:45.587Z"
         }
       ]
     },
