@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T04:19:45.527Z",
+  "updatedAt": "2026-12-11T08:50:45.587Z",
   "problems": [
     {
       "frontendId": "3",
@@ -124,6 +124,26 @@
           "path": "Leetcode/0014-longest-common-prefix/0014-longest-common-prefix.py",
           "sha": "657fe9385200c5bab51a85b298180a2fdd2eb758",
           "lastSyncedAt": "2026-12-01T15:43:52.694Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "17",
+      "title": "Letter Combinations of a Phone Number",
+      "slug": "letter-combinations-of-a-phone-number",
+      "problemName": "0017-letter-combinations-of-a-phone-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+      "folderPath": "Leetcode/0017-letter-combinations-of-a-phone-number/",
+      "readmePath": "Leetcode/0017-letter-combinations-of-a-phone-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0017-letter-combinations-of-a-phone-number.java",
+          "path": "Leetcode/0017-letter-combinations-of-a-phone-number/0017-letter-combinations-of-a-phone-number.java",
+          "sha": "612b037b92030a44cdebb28ae932e461858b2518",
+          "lastSyncedAt": "2026-12-11T08:50:45.587Z"
         }
       ]
     },
