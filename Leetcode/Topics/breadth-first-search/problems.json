@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-14T03:46:32.736Z",
+  "updatedAt": "2026-12-14T03:58:16.501Z",
   "problems": [
     {
       "frontendId": "100",
@@ -124,6 +124,26 @@
           "path": "Leetcode/0107-binary-tree-level-order-traversal-ii/0107-binary-tree-level-order-traversal-ii.java",
           "sha": "186088627bc510c9622448470b8b41e3f5ae2447",
           "lastSyncedAt": "2026-12-14T03:46:32.736Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "112",
+      "title": "Path Sum",
+      "slug": "path-sum",
+      "problemName": "0112-path-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/path-sum/",
+      "folderPath": "Leetcode/0112-path-sum/",
+      "readmePath": "Leetcode/0112-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0112-path-sum.java",
+          "path": "Leetcode/0112-path-sum/0112-path-sum.java",
+          "sha": "dbff353ab12424e84870236a2cd4a42d7f3174b2",
+          "lastSyncedAt": "2026-12-14T03:58:16.501Z"
         }
       ]
     },
