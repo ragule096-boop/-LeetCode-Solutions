@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 193 | 80 | 102 | 11 |
+| 194 | 80 | 103 | 11 |
 
 ## Activity
 
@@ -28,21 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 2 |
 | 2026-12-10 | 2 |
 | 2026-12-11 | 1 |
-| 2026-12-14 | 2 |
+| 2026-12-14 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 84 | 44% |
+| Array | 84 | 43% |
 | String | 39 | 20% |
 | Hash Table | 36 | 19% |
 | Depth-First Search | 35 | 18% |
-| Two Pointers | 30 | 16% |
-| Breadth-First Search | 26 | 13% |
+| Two Pointers | 30 | 15% |
+| Breadth-First Search | 27 | 14% |
+| Tree | 25 | 13% |
+| Binary Tree | 24 | 12% |
 | Math | 24 | 12% |
-| Tree | 24 | 12% |
-| Binary Tree | 23 | 12% |
 | Linked List | 23 | 12% |
 
 ## Topics
@@ -56,12 +56,12 @@ Contains topicwise list of solved problems.
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 16 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 7 |
-| [Binary Tree](Topics/binary-tree/) | 23 |
+| [Binary Tree](Topics/binary-tree/) | 24 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 10 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 26 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 27 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
@@ -112,7 +112,7 @@ Contains topicwise list of solved problems.
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 3 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
-| [Tree](Topics/tree/) | 24 |
+| [Tree](Topics/tree/) | 25 |
 | [Trie](Topics/trie/) | 6 |
 | [Two Pointers](Topics/two-pointers/) | 30 |
 | [Union-Find](Topics/union-find/) | 9 |
