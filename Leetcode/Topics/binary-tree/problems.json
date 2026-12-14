@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-14T03:58:16.501Z",
+  "updatedAt": "2026-12-14T04:18:39.819Z",
   "problems": [
     {
       "frontendId": "94",
@@ -204,6 +204,26 @@
           "path": "Leetcode/0112-path-sum/0112-path-sum.java",
           "sha": "dbff353ab12424e84870236a2cd4a42d7f3174b2",
           "lastSyncedAt": "2026-12-14T03:58:16.501Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "113",
+      "title": "Path Sum II",
+      "slug": "path-sum-ii",
+      "problemName": "0113-path-sum-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-sum-ii/",
+      "folderPath": "Leetcode/0113-path-sum-ii/",
+      "readmePath": "Leetcode/0113-path-sum-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0113-path-sum-ii.java",
+          "path": "Leetcode/0113-path-sum-ii/0113-path-sum-ii.java",
+          "sha": "1c53a5c3db144906937511d27e781686e8c8bfc1",
+          "lastSyncedAt": "2026-12-14T04:18:39.819Z"
         }
       ]
     },
