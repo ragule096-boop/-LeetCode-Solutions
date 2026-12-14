@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T03:18:25.133Z",
+  "updatedAt": "2026-12-14T04:36:06.233Z",
   "problems": [
     {
       "frontendId": "2",
@@ -244,6 +244,26 @@
           "path": "Leetcode/0070-climbing-stairs/0070-climbing-stairs.py",
           "sha": "df3f36824ad9c2f18429ecdaa6922baa1c99c9cf",
           "lastSyncedAt": "2026-12-01T15:44:30.060Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "150",
+      "title": "Evaluate Reverse Polish Notation",
+      "slug": "evaluate-reverse-polish-notation",
+      "problemName": "0150-evaluate-reverse-polish-notation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+      "folderPath": "Leetcode/0150-evaluate-reverse-polish-notation/",
+      "readmePath": "Leetcode/0150-evaluate-reverse-polish-notation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0150-evaluate-reverse-polish-notation.java",
+          "path": "Leetcode/0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
+          "sha": "7ae6bf6745e8677c424bbf22dc02be238cf650b5",
+          "lastSyncedAt": "2026-12-14T04:36:06.233Z"
         }
       ]
     },
