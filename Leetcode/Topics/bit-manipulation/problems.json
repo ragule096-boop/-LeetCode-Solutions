@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-08T04:15:14.228Z",
+  "updatedAt": "2026-12-14T02:58:06.964Z",
   "problems": [
     {
       "frontendId": "29",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0029-divide-two-integers/0029-divide-two-integers.java",
           "sha": "93215a5c5c0f5803ead08d919e5403ce50835857",
           "lastSyncedAt": "2026-12-08T04:15:14.228Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "78",
+      "title": "Subsets",
+      "slug": "subsets",
+      "problemName": "0078-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+      "folderPath": "Leetcode/0078-subsets/",
+      "readmePath": "Leetcode/0078-subsets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0078-subsets.java",
+          "path": "Leetcode/0078-subsets/0078-subsets.java",
+          "sha": "8e189376579e985a643bf2b15f56ef1014e0dd0f",
+          "lastSyncedAt": "2026-12-14T02:58:06.964Z"
         }
       ]
     },
