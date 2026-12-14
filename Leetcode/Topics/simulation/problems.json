@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-10T08:13:12.879Z",
+  "updatedAt": "2026-12-14T03:18:25.133Z",
   "problems": [
     {
       "frontendId": "54",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0054-spiral-matrix/0054-spiral-matrix.py",
           "sha": "e76b513f332482559fcf8038120f74430f7ac468",
           "lastSyncedAt": "2026-12-01T15:39:57.929Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "Leetcode/0067-add-binary/",
+      "readmePath": "Leetcode/0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0067-add-binary.java",
+          "path": "Leetcode/0067-add-binary/0067-add-binary.java",
+          "sha": "ca05c02b95bebb44734372838342b31ae28fc0f9",
+          "lastSyncedAt": "2026-12-14T03:18:25.133Z"
         }
       ]
     },
