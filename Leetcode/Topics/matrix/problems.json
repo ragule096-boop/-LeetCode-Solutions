@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-01T15:45:44.301Z",
+  "updatedAt": "2026-12-14T05:09:26.559Z",
   "problems": [
     {
       "frontendId": "36",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0200-number-of-islands/0200-number-of-islands.java",
           "sha": "9f1d99b05b8dfd378d7af031b2a0e6c38a0aa523",
           "lastSyncedAt": "2026-12-01T15:23:28.283Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "240",
+      "title": "Search a 2D Matrix II",
+      "slug": "search-a-2d-matrix-ii",
+      "problemName": "0240-search-a-2d-matrix-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+      "folderPath": "Leetcode/0240-search-a-2d-matrix-ii/",
+      "readmePath": "Leetcode/0240-search-a-2d-matrix-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0240-search-a-2d-matrix-ii.java",
+          "path": "Leetcode/0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.java",
+          "sha": "39bccbb85cccd8c16d459054a060a8737d0aaab7",
+          "lastSyncedAt": "2026-12-14T05:09:26.559Z"
         }
       ]
     },
