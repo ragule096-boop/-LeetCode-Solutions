@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-08T04:15:14.228Z",
+  "updatedAt": "2026-12-14T03:18:25.133Z",
   "problems": [
     {
       "frontendId": "2",
@@ -184,6 +184,26 @@
           "path": "Leetcode/0066-plus-one/0066-plus-one.java",
           "sha": "9bee1c1258a04bb98f741dee8fca1317823c8c32",
           "lastSyncedAt": "2026-12-01T15:35:37.715Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "Leetcode/0067-add-binary/",
+      "readmePath": "Leetcode/0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0067-add-binary.java",
+          "path": "Leetcode/0067-add-binary/0067-add-binary.java",
+          "sha": "ca05c02b95bebb44734372838342b31ae28fc0f9",
+          "lastSyncedAt": "2026-12-14T03:18:25.133Z"
         }
       ]
     },
