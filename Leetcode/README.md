@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 192 | 80 | 101 | 11 |
+| 193 | 80 | 102 | 11 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 2 |
 | 2026-12-10 | 2 |
 | 2026-12-11 | 1 |
-| 2026-12-14 | 1 |
+| 2026-12-14 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 84 | 44% |
-| String | 38 | 20% |
+| String | 39 | 20% |
 | Hash Table | 36 | 19% |
 | Depth-First Search | 35 | 18% |
 | Two Pointers | 30 | 16% |
-| Breadth-First Search | 26 | 14% |
-| Tree | 24 | 13% |
+| Breadth-First Search | 26 | 13% |
+| Math | 24 | 12% |
+| Tree | 24 | 12% |
 | Binary Tree | 23 | 12% |
 | Linked List | 23 | 12% |
-| Math | 23 | 12% |
 
 ## Topics
 
@@ -58,7 +58,7 @@ Contains topicwise list of solved problems.
 | [Binary Search Tree](Topics/binary-search-tree/) | 7 |
 | [Binary Tree](Topics/binary-tree/) | 23 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 9 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 10 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 26 |
@@ -90,7 +90,7 @@ Contains topicwise list of solved problems.
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 23 |
+| [Math](Topics/math/) | 24 |
 | [Matrix](Topics/matrix/) | 13 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
@@ -103,11 +103,11 @@ Contains topicwise list of solved problems.
 | [Randomized](Topics/randomized/) | 1 |
 | [Recursion](Topics/recursion/) | 10 |
 | [Shortest Path](Topics/shortest-path/) | 2 |
-| [Simulation](Topics/simulation/) | 3 |
+| [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 18 |
 | [Stack](Topics/stack/) | 13 |
-| [String](Topics/string/) | 38 |
+| [String](Topics/string/) | 39 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 3 |
