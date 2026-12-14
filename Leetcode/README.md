@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 194 | 80 | 103 | 11 |
+| 198 | 82 | 105 | 11 |
 
 ## Activity
 
@@ -28,47 +28,47 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 2 |
 | 2026-12-10 | 2 |
 | 2026-12-11 | 1 |
-| 2026-12-14 | 3 |
+| 2026-12-14 | 7 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 84 | 43% |
-| String | 39 | 20% |
-| Hash Table | 36 | 19% |
-| Depth-First Search | 35 | 18% |
+| Array | 85 | 43% |
+| String | 40 | 20% |
+| Depth-First Search | 37 | 19% |
+| Hash Table | 37 | 19% |
 | Two Pointers | 30 | 15% |
-| Breadth-First Search | 27 | 14% |
-| Tree | 25 | 13% |
-| Binary Tree | 24 | 12% |
-| Math | 24 | 12% |
+| Breadth-First Search | 28 | 14% |
+| Tree | 27 | 14% |
+| Binary Tree | 26 | 13% |
+| Math | 25 | 13% |
 | Linked List | 23 | 12% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 84 |
-| [Backtracking](Topics/backtracking/) | 4 |
+| [Array](Topics/array/) | 85 |
+| [Backtracking](Topics/backtracking/) | 5 |
 | [Bellman–Ford Algorithm](Topics/bellman-ford-algorithm/) | 1 |
 | [Bidirectional Search](Topics/bidirectional-search/) | 1 |
 | [Binary Lifting](Topics/binary-lifting/) | 1 |
 | [Binary Search](Topics/binary-search/) | 16 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 7 |
-| [Binary Tree](Topics/binary-tree/) | 24 |
+| [Binary Tree](Topics/binary-tree/) | 26 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 10 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 27 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 28 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Counting](Topics/counting/) | 5 |
 | [Data Stream](Topics/data-stream/) | 2 |
 | [Database](Topics/database/) | 17 |
-| [Depth-First Search](Topics/depth-first-search/) | 35 |
+| [Depth-First Search](Topics/depth-first-search/) | 37 |
 | [Design](Topics/design/) | 11 |
 | [Dijkstra's Algorithm](Topics/dijkstra/) | 1 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
@@ -81,7 +81,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Graph Theory](Topics/graph/) | 9 |
 | [Greedy](Topics/greedy/) | 5 |
-| [Hash Table](Topics/hash-table/) | 36 |
+| [Hash Table](Topics/hash-table/) | 37 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Iterator](Topics/iterator/) | 1 |
 | [Kosaraju's Algorithm](Topics/kosarajus-algorithm/) | 1 |
@@ -90,7 +90,7 @@ Contains topicwise list of solved problems.
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 24 |
+| [Math](Topics/math/) | 25 |
 | [Matrix](Topics/matrix/) | 13 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
@@ -105,14 +105,14 @@ Contains topicwise list of solved problems.
 | [Shortest Path](Topics/shortest-path/) | 2 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
-| [Sorting](Topics/sorting/) | 18 |
-| [Stack](Topics/stack/) | 13 |
-| [String](Topics/string/) | 39 |
+| [Sorting](Topics/sorting/) | 19 |
+| [Stack](Topics/stack/) | 14 |
+| [String](Topics/string/) | 40 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tarjan's SCC Algorithm](Topics/tarjans-scc-algorithm/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 3 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
-| [Tree](Topics/tree/) | 25 |
+| [Tree](Topics/tree/) | 27 |
 | [Trie](Topics/trie/) | 6 |
 | [Two Pointers](Topics/two-pointers/) | 30 |
 | [Union-Find](Topics/union-find/) | 9 |
