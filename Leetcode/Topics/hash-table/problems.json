@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T04:50:35.534Z",
+  "updatedAt": "2026-12-16T02:57:13.650Z",
   "problems": [
     {
       "frontendId": "1",
@@ -544,6 +544,26 @@
           "path": "Leetcode/0721-accounts-merge/0721-accounts-merge.java",
           "sha": "0f9d2e117b9530d7301f5fdd57091cbb3958a2db",
           "lastSyncedAt": "2026-12-01T15:21:18.607Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "763",
+      "title": "Partition Labels",
+      "slug": "partition-labels",
+      "problemName": "0763-partition-labels",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-labels/",
+      "folderPath": "Leetcode/0763-partition-labels/",
+      "readmePath": "Leetcode/0763-partition-labels/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0763-partition-labels.java",
+          "path": "Leetcode/0763-partition-labels/0763-partition-labels.java",
+          "sha": "1cfcf19fb309551de15da2ba412d4b4fc483cef1",
+          "lastSyncedAt": "2026-12-16T02:57:13.650Z"
         }
       ]
     },
