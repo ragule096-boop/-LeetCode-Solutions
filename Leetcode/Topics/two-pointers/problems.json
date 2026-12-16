@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-14T14:53:52.207Z",
+  "updatedAt": "2026-12-16T02:57:13.650Z",
   "problems": [
     {
       "frontendId": "5",
@@ -464,6 +464,26 @@
           "path": "Leetcode/0653-two-sum-iv-input-is-a-bst/0653-two-sum-iv-input-is-a-bst.java",
           "sha": "c75b7af231d9e78a482da5370b53b0bf127388e0",
           "lastSyncedAt": "2026-12-01T15:24:17.536Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "763",
+      "title": "Partition Labels",
+      "slug": "partition-labels",
+      "problemName": "0763-partition-labels",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-labels/",
+      "folderPath": "Leetcode/0763-partition-labels/",
+      "readmePath": "Leetcode/0763-partition-labels/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0763-partition-labels.java",
+          "path": "Leetcode/0763-partition-labels/0763-partition-labels.java",
+          "sha": "1cfcf19fb309551de15da2ba412d4b4fc483cef1",
+          "lastSyncedAt": "2026-12-16T02:57:13.650Z"
         }
       ]
     },
